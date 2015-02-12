@@ -1,4 +1,4 @@
-The structure of the message is inspired in the manifest file that describes a *[Research Object Bundle](https://researchobject.github.io/specifications/bundle/#manifest)*. It is given by a JSON object with the following members:  
+The structure of the message is inspired by the manifest file that describes a *[Research Object Bundle](https://researchobject.github.io/specifications/bundle/#manifest)*. It is given by a JSON object with the following members:  
 * **id**: universally unique message identifier (UUID). It is mandatory.
 * **createdOn**:
 * **createdBy**:
