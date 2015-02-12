@@ -1,2 +1,0 @@
-# proof
-bla bla bla
