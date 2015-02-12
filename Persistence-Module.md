@@ -1,6 +1,6 @@
 This module is responsible to persist the [SIM](https://github.com/fitash/epnoi/wiki/Information-Message-Structure) in some different formats. It is composed by light parallel workers specialized by the type of repository handled. 
 ![persistence](https://dl.dropboxusercontent.com/u/299257/epnoi/images/persistence.png)
-Exist four type of repositories, one for each data model: *Rdf*, *Text*, *Graph* and *Object*.
+Exist four repositories, one for each data model used: *Rdf*, *Text*, *Graph* and *Object*.
 
 ### RDF Store
 [4Store](http://4store.org) is the database storage and query engine used in this system to holds RDF data. It is a scalable, secure, fast and efficient RDF store.
