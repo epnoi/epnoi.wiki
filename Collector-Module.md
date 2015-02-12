@@ -1,6 +1,6 @@
 This module is responsible for create or update content in the system. Multiple threads are continuously looking for changes in a list of valid sources.  
 They can be remote web services publishing research content under the [OAI](http://www.openarchives.org/OAI/openarchivesprotocol.html) specification or following the Web Feed format (e.g *rss*, *atom*). Also, they can be journal websites such as [ScienceDirect](http://www.sciencedirect.com), [Elsevier](http://www.elsevier.com) , [Springer](http://www.springer.com/gp/) or even [Wikipedia](http://www.wikipedia.org). Moreover, anyone can publish manually content by using our API.  
-
+![collector](https://dl.dropboxusercontent.com/u/299257/epnoi/images/collector.png)
 When a new resource is detected, i.e a new resource is published or modified, a new *[structured information message (SIM)](https://github.com/fitash/epnoi/wiki/Information-Message-Structure)* is built and published into the *Resource Box* to be processed.  
 At this stage,  the resource is not processed yet. Only a *SIM* is composed with the URI, date and status, *i.e creation or modification*, of the resource. 
 ## Distributed Deployment
