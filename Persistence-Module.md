@@ -1,4 +1,4 @@
-This module is responsible to persist the [SIM](https://github.com/fitash/epnoi/wiki/Information-Message-Structure). It is composed by light parallel workers specialized by the type of repository handled. 
+This module is responsible to persist the [SIM](https://github.com/fitash/epnoi/wiki/Information-Message-Structure) in some different formats. It is composed by light parallel workers specialized by the type of repository handled. 
 ![persistence](https://dl.dropboxusercontent.com/u/299257/epnoi/images/persistence.png)
 Exist four type of repositories, one for each data model: *Rdf*, *Text*, *Graph* and *Object*.
 
