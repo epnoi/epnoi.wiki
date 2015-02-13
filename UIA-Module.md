@@ -17,7 +17,7 @@ Operations for handle [Research Objects (RO)](http://www.researchobject.org). Yo
 ##/resources
 Operations about resources of the system. You can create a resource of a given type (e.g *papers*, *annotations*, *researchObjects*, *informationSources*, *informationSourcesSubscriptions* and even *users*). 
 ##/searchs
-Read a RO from an URI.
+Search research objects using Sparql or Solr queries.
 ##/users/{USER_ID}/notifications/informationSources
 Read notifications of the user identified by USER_ID for one or for all the information sources.
 ##/users/{USER_ID}/subscriptions/informationSources
