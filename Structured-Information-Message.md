@@ -18,3 +18,5 @@ The structure of the message is extracted from the manifest file that describes 
         * Another annotation, which must match the uri as listed under annotations.
 * **code**: a number (4 digits) that identifies the current operation.     
 * **status**: a number (4 digits) that identifies the status of the operation.
+* **frequency vector**: set of terms where each term is associated with its frequency. It represents the content description of the resource.
+* **probability density vector**: set of probability distributions associated with the term vector. It represents the structural properties of a document.
