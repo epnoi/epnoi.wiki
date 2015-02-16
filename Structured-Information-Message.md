@@ -4,7 +4,7 @@ The structure of the message is extracted from the manifest file that describes 
 * **createdBy**: The creator of the resource representation (e.g. who saved it from an application). The creator is an agent, e.g. a person, organization or software. This may be different from the agent who conceptually formed the resource (e.g. wrote the document), which should be indicated with authoredBy. The creator should be an object with the following members:
     * **name**: The full name of the agent. The name must be present.  
     * **uri**: A URI identifying the agent. The URI should be present, and should be a valid [WebID](http://www.w3.org/wiki/WebID).  
-    * **orcid**: An [ORCID](http://orcid.org) identifier for this agent. For instance, http://orcid.org/0000-0001-9842-9718. An ORCID may be present if known, and must be a URI.
+    * **orcid**: An [ORCID](http://orcid.org) identifier for this agent. An ORCID may be present if known, and must be a URI.
 * **authoredOn**: The time the resource was conceptually formed. The author time should be present if different from **createdOn**. The value must be a `xsd:dateTime` formatted timestamp (ISO 8601), and should include the time zone.
 * **authoredBy**: The author of the resource, i.e. the agent(s) that conceptually formed its content. The author should be present if different from **createdBy**. The author should be a JSON object with the same members and requirements as for **createdBy**, but may be a list to indicate multiple authors.  
 * **retrievedFrom**: The absolute URI where a resource has been retrieved from. This property should be accompanied with **retrievedOn** and **retrievedBy**.
