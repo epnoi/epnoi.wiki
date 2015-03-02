@@ -2,6 +2,8 @@ Welcome to **Epnoi**, an open-source, content-based recommender system powered b
 
 This wiki is the main source of documentation for developers contributing to the **Epnoi** project. If this is your first time hearing about **Epnoi**, we recommend starting with the **[DrInventor](http://drinventor.eu)** website.  
 
+This work is funded by the EC-funded project DrInventor ([www.drinventor.eu](www.drinventor.eu)).   
+
 # Quick Navigation  
 | ![question](https://dl.dropboxusercontent.com/u/299257/epnoi/images/question.png)       | ![tools](https://dl.dropboxusercontent.com/u/299257/epnoi/images/tools.png)          | ![server](https://dl.dropboxusercontent.com/u/299257/epnoi/images/servers.png)  | ![server](https://dl.dropboxusercontent.com/u/299257/epnoi/images/productivity.png)  | ![zoom](https://dl.dropboxusercontent.com/u/299257/epnoi/images/zoom77.png)  |
 | ----- |:-------------:| :-----:| :-----:| :-----:|
