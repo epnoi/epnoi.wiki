@@ -6,6 +6,7 @@ The API is both WS-REST following the *Hypermedia As The Engine Of Application S
 
 You can try our API in [console]()(NYA)
 
+
 ## Endpoints
 
 ### Documents
@@ -103,7 +104,6 @@ A `Word` is the smallest unit of a `Document`
 - [`GET` words/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiWordsIdDomainsGet)
 - [`GET` words/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiWordsIdDocumentsGet)
 - [`GET` words/{id}/topics](https://github.com/fitash/epnoi/wiki/ApiWordsIdTopicsGet)
-- [`GET` words/{id}/terms](https://github.com/fitash/epnoi/wiki/ApiWordsIdTermsGet)
 - [`PUT` words](https://github.com/fitash/epnoi/wiki/ApiWordsPut)
 - [`PUT` words/{id}](https://github.com/fitash/epnoi/wiki/ApiWordsIdPut)
 - [`POST` words](https://github.com/fitash/epnoi/wiki/ApiWordsPost)
@@ -118,7 +118,6 @@ A `Term` is a particular definition of a `Word`
 - [`GET` terms/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiTermsIdDocumentsGet)
 - [`GET` terms/{id}/topics](https://github.com/fitash/epnoi/wiki/ApiTermsIdTopicsGet)
 - [`GET` terms/{id}/relations](https://github.com/fitash/epnoi/wiki/ApiTermsIdRelationsGet)
-- [`GET` terms/{id}/words](https://github.com/fitash/epnoi/wiki/ApiTermsIdWordsGet)
 - [`PUT` terms](https://github.com/fitash/epnoi/wiki/ApiTermsPut)
 - [`PUT` terms/{id}](https://github.com/fitash/epnoi/wiki/ApiTermsIdPut)
 - [`POST` terms](https://github.com/fitash/epnoi/wiki/ApiTermsPost)
@@ -128,3 +127,16 @@ A `Term` is a particular definition of a `Word`
 ### Relations 
 A relation is a connection between resources. It can be a *Semantic Relation* between `Terms` or an *Associative Relation* between `Entities`
 - [`GET` relations](https://github.com/fitash/epnoi/wiki/ApiRelationsGet)
+- [`GET` relations/{id}](https://github.com/fitash/epnoi/wiki/ApiRelationsIdGet)
+- [`GET` relations/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiRelationsIdDomainsGet)
+- [`GET` relations/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiRelationsIdDocumentsGet)
+- [`GET` relations/{id}/topics](https://github.com/fitash/epnoi/wiki/ApiRelationsIdTopicsGet)
+
+
+
+
+
+
+
+
+
