@@ -10,6 +10,7 @@ You can try our API in [console]()(NYA)
 
 ![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-uia-resources.png)  
 
+
 ## Endpoints
 
 ### Documents
@@ -35,7 +36,7 @@ A `Domain` is a group of `Documents`
 - [`DELETE` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdDelete)
 
 ### Topics 
-A `Topic` is an abstract notion of distribution of `Words`
+A `Topic` is a sorted list of `Words`
 - [`GET` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsGet)
 - [`GET` topics/{id}](https://github.com/fitash/epnoi/wiki/ApiTopicsIdGet)
 - [`GET` topics/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDocumentsGet)
