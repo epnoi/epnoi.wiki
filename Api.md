@@ -24,6 +24,7 @@ A `Document` is a textual resource.
 A `Domain` is a group of `Documents`
 - [`GET` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsGet)
 - [`GET` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdGet)
+- [`GET` domains/{id}/topics](https://github.com/fitash/epnoi/wiki/ApiDomainsIdTopicsGet)
 - [`PUT` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsPut)
 - [`PUT` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdPut)
 - [`POST` domains/](https://github.com/fitash/epnoi/wiki/ApiDomainsPost)
@@ -34,7 +35,6 @@ A `Domain` is a group of `Documents`
 A `Topic` is an abstract notion of distribution of `Words`
 - [`GET` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsGet)
 - [`GET` topics/{id}](https://github.com/fitash/epnoi/wiki/ApiTopicsIdGet)
-- [`GET` topics/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDomainsGet)
 - [`GET` topics/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDocumentsGet)
 - [`GET` topics/{id}/parts](https://github.com/fitash/epnoi/wiki/ApiTopicsIdPartsGet)
 - [`PUT` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsPut)
