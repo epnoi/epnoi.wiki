@@ -8,6 +8,7 @@ You can try our API in [console]()(NYA)
 
 
 
+
 ## Endpoints
 
 ### Documents
@@ -15,7 +16,6 @@ A `Document` is a textual resource.
 - [`GET` documents](https://github.com/fitash/epnoi/wiki/ApiDocumentsGet)
 - [`GET` documents/{id}](https://github.com/fitash/epnoi/wiki/ApiDocumentsIdGet)
 - [`GET` documents/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiDocumentsIdDomainsGet)
-- [`GET` documents/{id}/topics](https://github.com/fitash/epnoi/wiki/ApiDocumentsIdTopicsGet)
 - [`PUT` documents](https://github.com/fitash/epnoi/wiki/ApiDocumentsPut)
 - [`PUT` documents/{id}](https://github.com/fitash/epnoi/wiki/ApiDocumentsIdPut)
 - [`POST` documents](https://github.com/fitash/epnoi/wiki/ApiDocumentsPost)
