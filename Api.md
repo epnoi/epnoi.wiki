@@ -7,8 +7,6 @@ The API is both WS-REST following the *Hypermedia As The Engine Of Application S
 You can try our API in [console]()(NYA)
 
 
-
-
 ## Endpoints
 
 ### Documents
@@ -38,6 +36,7 @@ A `Topic` is an abstract notion of distribution of `Words`
 - [`GET` topics/{id}](https://github.com/fitash/epnoi/wiki/ApiTopicsIdGet)
 - [`GET` topics/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDomainsGet)
 - [`GET` topics/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDocumentsGet)
+- [`GET` topics/{id}/parts](https://github.com/fitash/epnoi/wiki/ApiTopicsIdPartsGet)
 - [`PUT` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsPut)
 - [`PUT` topics/{id}](https://github.com/fitash/epnoi/wiki/ApiTopicsIdPut)
 - [`POST` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsPost)
@@ -50,7 +49,6 @@ A `Part` is an abstract division of a `Document`
 - [`GET` parts/{id}](https://github.com/fitash/epnoi/wiki/ApiPartsIdGet)
 - [`GET` parts/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiPartsIdDomainsGet)
 - [`GET` parts/{id}/document](https://github.com/fitash/epnoi/wiki/ApiPartsIdDocumentsGet)
-- [`GET` parts/{id}/topics](https://github.com/fitash/epnoi/wiki/ApiPartsIdTopicsGet)
 - [`PUT` parts](https://github.com/fitash/epnoi/wiki/ApiPartsPut)
 - [`PUT` parts/{id}](https://github.com/fitash/epnoi/wiki/ApiPartsIdPut)
 - [`POST` parts/{id}](https://github.com/fitash/epnoi/wiki/ApiPartsIdPost)
