@@ -11,6 +11,7 @@ You can try our API in [console]()(NYA)
 ![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-uia-resources.png)  
 
 
+
 ## Endpoints
 
 ### Documents
@@ -36,7 +37,7 @@ A `Domain` is a group of `Documents`
 - [`DELETE` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdDelete)
 
 ### Topics 
-A `Topic` is a sorted list of `Words`
+A `Topic` is a sorted list of `Words` based on co-occurrences in `Documents` of a `Domain`
 - [`GET` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsGet)
 - [`GET` topics/{id}](https://github.com/fitash/epnoi/wiki/ApiTopicsIdGet)
 - [`GET` topics/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDocumentsGet)
@@ -105,7 +106,7 @@ A `Term` is a particular definition of a `Word`
 - [`DELETE` terms/{id}](https://github.com/fitash/epnoi/wiki/ApiTermsIdDelete)
 
 ### Relations 
-A relation is a connection between resources. It can be a *Semantic Relation* between `Terms` or an *Associative Relation* between `Entities`
+A relation is a connection between `Entities` or `Terms`. So, it can be a *Semantic Relation* between `Terms` or an *Associative Relation* between `Entities`
 - [`GET` relations](https://github.com/fitash/epnoi/wiki/ApiRelationsGet)
 - [`GET` relations/{id}](https://github.com/fitash/epnoi/wiki/ApiRelationsIdGet)
 - [`GET` relations/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiRelationsIdDomainsGet)
