@@ -6,6 +6,9 @@ The API is both WS-REST following the *Hypermedia As The Engine Of Application S
 
 You can try our API in [console]()(NYA)
 
+## Resources
+
+![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-uia-resources.png)  
 
 ## Endpoints
 
