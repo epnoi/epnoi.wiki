@@ -7,18 +7,11 @@ GET /domains
 Returns a list of domains
 
 ## Fields
-This a ***short representation*** of `Domain`:  
-
-- `name`: a name given to the domain
-- `description`: an account of the domain
-- `size`: number of documents included
-- `uri`: unique assigned identifier
+For each domain, a short representation composed by *name* and *uri* is returned. If you need more information, you can use the `fields` parameter (details below)
 
 ``` json
 {
 	"name": "iswc-2015",
-	"description": "papers from the 14th International Semantic Web Conference",
-	"size": 248,
 	"uri": "/documents/122212"
 }
 ```
@@ -28,7 +21,7 @@ This a ***short representation*** of `Domain`:
 
 ### Filtering
 
-- `size`: number of documents included in the domain
+Every field can be used as filter by the relational operator `=`. Numeric values also admit `>` and `<`.
 
 ```
 GET /domains?size>100
@@ -47,10 +40,10 @@ This returns a list of documents sorted by descending sizes and ascending names.
 
 ### Field Selection
 
-Maybe you don't need all the attributes. Choose returned fields.
+Maybe you need more than default attributes. Choose the returned among described in [Domain](https://github.com/fitash/epnoi/wiki/ApiDomainsIdGet)
 
 ```
-GET /domains?fields=name,uri
+GET /domains?fields=name,description,size,uri
 ```
 
 ### Paging
