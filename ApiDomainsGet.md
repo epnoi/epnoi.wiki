@@ -1,4 +1,4 @@
-# Domains List
+# Domain List
 ```
 GET /domains
 ```
@@ -7,7 +7,7 @@ GET /domains
 Returns a list of domains
 
 ## Fields
-For each domain, a short representation composed by *name* and *uri* is returned. If you need more information, you can use the `fields` parameter (details below)
+For each domain, a short representation composed by **name** and **uri** is returned. If you need more information, you can use the `field selection` parameter (details below)
 
 ``` json
 {
