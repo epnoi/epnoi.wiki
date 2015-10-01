@@ -1,13 +1,13 @@
 # Document Resource
 ```
-	GET /documents
+GET /documents
 ```
 
 ## Description
 Returns a listing of documents
 
 ## Fields
-This a short representation of `Document`:  
+This a ***short representation*** of `Document`:  
 
 - `title`: a name given to the resource
 - `uri`: unique identifier
