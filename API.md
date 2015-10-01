@@ -8,11 +8,21 @@ You can try our API in [console]()(NYA)
 
 ## Resources
 
-![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-uia-resources.png)  
+![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-uia-resources900x700.png)  
 
 
 
 ## Endpoints
+
+### Domains
+A `Domain` is a group of `Documents`
+- [`GET` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsGet)
+- [`GET` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdGet)
+- [`PUT` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsPut)
+- [`PUT` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdPut)
+- [`POST` domains/](https://github.com/fitash/epnoi/wiki/ApiDomainsPost)
+- [`DELETE` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsDelete)
+- [`DELETE` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdDelete)
 
 ### Documents
 A `Document` is a textual resource.
@@ -25,21 +35,11 @@ A `Document` is a textual resource.
 - [`DELETE` documents](https://github.com/fitash/epnoi/wiki/ApiDocumentsDelete)
 - [`DELETE` documents/{id}](https://github.com/fitash/epnoi/wiki/ApiDocumentsIdDelete)
 
-### Domains
-A `Domain` is a group of `Documents`
-- [`GET` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsGet)
-- [`GET` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdGet)
-- [`GET` domains/{id}/topics](https://github.com/fitash/epnoi/wiki/ApiDomainsIdTopicsGet)
-- [`PUT` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsPut)
-- [`PUT` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdPut)
-- [`POST` domains/](https://github.com/fitash/epnoi/wiki/ApiDomainsPost)
-- [`DELETE` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsDelete)
-- [`DELETE` domains/{id}](https://github.com/fitash/epnoi/wiki/ApiDomainsIdDelete)
-
 ### Topics 
 A `Topic` is a sorted list of `Words` based on co-occurrences in `Documents` of a `Domain`
 - [`GET` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsGet)
 - [`GET` topics/{id}](https://github.com/fitash/epnoi/wiki/ApiTopicsIdGet)
+- [`GET` topics/{id}/domains](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDomainsGet)
 - [`GET` topics/{id}/documents](https://github.com/fitash/epnoi/wiki/ApiTopicsIdDocumentsGet)
 - [`GET` topics/{id}/parts](https://github.com/fitash/epnoi/wiki/ApiTopicsIdPartsGet)
 - [`PUT` topics](https://github.com/fitash/epnoi/wiki/ApiTopicsPut)
