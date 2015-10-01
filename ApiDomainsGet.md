@@ -1,4 +1,4 @@
-# Document Resource
+# Domains
 ```
 GET /domains
 ```
