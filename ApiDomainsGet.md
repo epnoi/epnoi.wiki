@@ -1,10 +1,10 @@
-# Domains
+# Domains List
 ```
 GET /domains
 ```
 
 ## Description
-Returns a listing of domains
+Returns a list of domains
 
 ## Fields
 This a ***short representation*** of `Domain`:  
@@ -78,7 +78,7 @@ Uses HTTP Standard codes:
 
 ``` json
 {
-  "message": "Parameter: 'length' does not exist",
+  "message": "Parameter: 'xxxx' does not exist",
   "code": 34,
   "moreInfo": "http://.../errors/34"
 } 
