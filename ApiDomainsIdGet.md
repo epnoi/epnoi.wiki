@@ -74,15 +74,15 @@ GET /domains/1122322?fields=name,size,documents
 	"documents" :
 	[
 		{
-			"name": "Modeling and Optimizing Eye Vergence Response to Stereoscopic Cuts",
+			"title": "Modeling and Optimizing Eye Vergence Response to Stereoscopic Cuts",
 			"uri": "/documents/122212"
 		},
 		{
-			"name": "On-line Learning of Parametric Mixture Models for Light Transport Simulation",
+			"title": "On-line Learning of Parametric Mixture Models for Light Transport Simulation",
 			"uri": "/documents/100513"
 		},
 		{
-			"name": "Online Motion Synthesis Using Sequential Monte Carlo",
+			"title": "Online Motion Synthesis Using Sequential Monte Carlo",
 			"uri": "/documents/823212"
 		}
 	] 
