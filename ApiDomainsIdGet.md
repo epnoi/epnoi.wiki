@@ -10,9 +10,11 @@ Returns details of a domain
 - **name**: alias
 - **description**: an account of the domain
 - **size**: number of documents added
-- **uri**: unique identifer
+- **uri**: unique identifer  
+
 ***
-These fields must be selected by the `field selection` parameter:  
+
+The following fields must be explicity selected by the `field selection` parameter:  
 - **documents**: list of [Documents](https://github.com/fitash/epnoi/wiki/ApiDocumentsGet)
 - **topics**: list of [Topics](https://github.com/fitash/epnoi/wiki/ApiTopicsGet)
 - **parts**: list of [Parts](https://github.com/fitash/epnoi/wiki/ApiPartsGet)
