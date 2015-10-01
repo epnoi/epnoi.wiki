@@ -12,6 +12,15 @@ Returns details of a domain
 - **size**: number of documents added
 - **uri**: unique identifer  
 
+``` json
+{
+	"name": "iswc-2015",
+	"description": "Papers from the 14th International Semantic Web Conference",
+	"size": 234,
+	"uri": "/domains/122212"
+}
+```
+
 ***
 
 The following fields must be explicity selected by the `field selection` parameter:  
@@ -22,16 +31,6 @@ The following fields must be explicity selected by the `field selection` paramet
 - **relations**: list of [Relations](https://github.com/fitash/epnoi/wiki/ApiRelationsGet)
 - **entities**: list of [Entities](https://github.com/fitash/epnoi/wiki/ApiEntitiesGet)
 - **words**: list of [Words](https://github.com/fitash/epnoi/wiki/ApiWordsGet)
-
-``` json
-{
-	"name": "iswc-2015",
-	"description": "Papers from the 14th International Semantic Web Conference",
-	"size": 234,
-	"uri": "/domains/122212"
-}
-```
-
 
 ## Parameters
 
