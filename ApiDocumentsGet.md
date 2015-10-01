@@ -7,7 +7,7 @@ GET /documents
 Returns a list of documents
 
 ## Fields
-For each document, a short representation composed by **title** and **uri** is returned. If you need more information, you can use the `fields` parameter (details below)
+For each document, a short representation composed by **title** and **uri** is returned. If you need more information, you can use the `field selection` parameter (details below)
 
 ``` json
 {
