@@ -1,32 +1,18 @@
-# Document Resource
+# Document List
 ```
 GET /documents
 ```
 
 ## Description
-Returns a listing of documents
+Returns a list of documents
 
 ## Fields
-This a ***short representation*** of `Document`:  
-
-- `title`: a name given to the resource
-- `uri`: unique identifier
-- `domains`: groups where the document is included  
+For each document, a short representation composed by **title** and **uri** is returned. If you need more information, you can use the `fields` parameter (details below)
 
 ``` json
 {
-	"title": "Guided Visibility Sampling",
-	"uri": "/documents/122212",
-	"domains": [
-		{
-			"name": "siggraph-2006",
-			"uri": "/domains/1123"					
-		},
-		{
-			"name": "drinventor",
-			"uri": "/domains/3423"					
-		}
-	]
+	"title": "Modeling and Optimizing Eye Vergence Response to Stereoscopic Cuts",
+	"uri": "/documents/223921102"
 }
 ```
 
@@ -35,35 +21,35 @@ This a ***short representation*** of `Document`:
 
 ### Filtering
 
-- `domain`: Set the corpus to be retrieved
+Every field can be used as filter by the relational operator `=`. Numeric values also admit `>` and `<`.
 
 ```
-GET /documents?domain=iswc-2015
+GET /documents?words.size>100
 ```
 
-This returns the list of documents assigned to the *iswc-2015* domain
+This returns the list of documents with more than 100 words
 
 ### Sorting
 Allows ascending and descending sorting over multiple fields
 
 ```
-GET /documents?sort=-title,+domain
+GET /documents?sort=-title,+published
 ```
 
-This returns a list of documents sorted by descending titles and ascending domains.
+This returns a list of documents sorted by descending titles and ascending publication dates.
 
 ### Field Selection
 
-Maybe you don't need all the attributes. Choose returned fields.
+Maybe you need more than default attributes. Choose the returned among described in [Document](https://github.com/fitash/epnoi/wiki/ApiDocumentsIdGet)
 
 ```
-GET /documents?fields=uri,domain
+GET /documents?fields=title,creators,published,uri
 ```
 
 ### Paging
 
 - `offset`: specific page to be returned. Default is 0.
-- `limit`: max number of documents by page. Default is 20.
+- `limit`: max number of resources by page. Default is 20.
 
 ```
 GET /documents?offset=2&limit=20
@@ -85,9 +71,9 @@ Uses HTTP Standard codes:
 
 ``` json
 {
-  "message": "Parameter: 'name' does not exist",
+  "message": "Parameter: 'xxxx' does not exist",
   "code": 34,
-  "moreInfo": "http://.../errors/12345"
+  "moreInfo": "http://.../errors/34"
 } 
 
 ```
@@ -97,7 +83,7 @@ Uses HTTP Standard codes:
 
 ### Request
 ```
-GET /documents?sort=+title
+GET /documents?sort=-title&language=en&fields=title,format,uri
 ```
 
 ### Response
@@ -106,33 +92,20 @@ GET /documents?sort=+title
 	"documents" :
 	[
 		{
-			"title": "Guided Visibility Sampling",
-			"uri": "/documents/122212",
-			"domains": [
-				{
-					"name": "siggraph-2006",
-					"uri": "/domains/1123"					
-				},
-				{
-					"name": "drinventor",
-					"uri": "/domains/3423"					
-				}
-			]
+			"name": "Modeling and Optimizing Eye Vergence Response to Stereoscopic Cuts",
+			"format": "pdf",
+			"uri": "/documents/122212"
 		},
 		{
-			"title": "Intrinsic Images in the Wild",
-			"uri": "/documents/4225211",
-			"domains": [
-				{
-					"name": "siggraph-2014",
-					"uri": "/domains/1123"					
-				},
-				{
-					"name": "drinventor",
-					"uri": "/domains/3423"					
-				}
-			]
-		}
+			"name": "On-line Learning of Parametric Mixture Models for Light Transport Simulation",
+			"format": "pdf",
+			"uri": "/documents/100513"
+		},
+		{
+			"name": "Online Motion Synthesis Using Sequential Monte Carlo",
+			"format": "pdf",
+			"uri": "/documents/823212"
+		},
 	]
 }
 ```
