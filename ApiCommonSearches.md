@@ -26,7 +26,7 @@ Sample Response:
 ```
 
 
-### get details of a domain
+### read details of a domain
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<133203>
@@ -47,7 +47,7 @@ Sample Response:
 }
 ```
 
-### list of documents in a domain
+### list documents of a domain
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/documents
@@ -71,7 +71,7 @@ Sample Response:
 }
 ```
 
-### list of topics discovered in a domain
+### list topics discovered in a domain
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/topics
@@ -96,10 +96,10 @@ Sample Response:
 ```
 
 
-### list of organizations (entities)
+### list organizations discovered in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/entities?type=organization
+curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/entities?type=organization
 ```
 
 Sample Response:
@@ -121,10 +121,10 @@ Sample Response:
 ```
 
 
-### list of semantic relations
+### list semantic relations discovered in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/relations?type=semantic
+curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/relations?type=semantic
 ```
 
 Sample Response:
@@ -161,10 +161,10 @@ Sample Response:
 
 
 
-### sorted list of terms by frequency
+### list terms, sorted by frequency, in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/terms?sort=-times
+curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/terms?sort=-times
 ```
 
 Sample Response:
@@ -187,11 +187,8 @@ Sample Response:
 }
 ```
 
-## By Document
 
-### Search a document by title
-
-System will return a list of documents matching to the title:  
+### search a document by title
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/documents?title=Toward*
@@ -215,7 +212,7 @@ Sample Response:
 }
 ```
 
-### Get the last document added from a source
+### search the last document added from a source
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/documents?source=mySource&sort=-added&limit=1
@@ -234,7 +231,7 @@ Sample Response:
 }
 ```
 
-### Get the topic distribution of a document
+### read the topic distribution of a document
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/documents/<437921102>/topics
@@ -246,18 +243,22 @@ Response:
 {
 	"topics": [
 		{
+			"sample": "bound,proceed,overal,connect,necessari,architectur,particular,actual,total,although",
 			"uri": "/topics/1102",
 			"rate": 0.56647
 		},
 		{
+			"sample": "illumin,frequenc,diffus,reflect,specular,light,valid,materi,scene,simul",
 			"uri": "/topics/1376",
 			"rate": 0.32234
 		},
 		{
+			"sample": "pixel,either,accur,suffici,render,surfac,control,captur,reproduc,simmilar",
 			"uri": "/topics/2052",
 			"rate": 0.78828
 		},
 		{
+			"sample": "finit,numer,solid,coupl,scheme,densiti,boundari,physic,discret,author",
 			"uri": "/topics/4434",
 			"rate": 0.32291
 		}
@@ -267,10 +268,7 @@ Response:
 ```
 
 
-
-## By Topic
-
-### Get the sorted list of documents containing a topic
+### list documents, sorted by rate, containing a topic
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/topics/<2052>/documents?sort=-rate
@@ -282,27 +280,31 @@ Response:
 {
 	"documents": [
 		{
+			"title": "ShadowDraw: Real-Time User Guidance for Freehand Drawing",
 			"uri": "/documents/11022282",
 			"rate": 0.98647
 		},
 		{
+			"title": "Motion Capture from Body-Mounted Cameras",
 			"uri": "/documents/11022276",
 			"rate": 0.97234
 		},
 		{
+			"title": "Exploration of Continuous Variability in Collections of 3D Shapes",
 			"uri": "/documents/20524282",
 			"rate": 0.90828
 		},
 		{
-			"uri": "/documents/44341103",
-			"rate": 0.54291
+			"title": "A Versatile HDR Video Production System",
+			"uri": "/documents/437921102",
+			"rate": 0.78828
 		}
 		..
 	]	
 }
 ```
 
-### Get the top ten words of a topic
+### list top ten words of a topic sorted by rate
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/topics/<2052>/words?sort=-rate&limit=10
@@ -338,9 +340,7 @@ Response:
 }
 ```
 
-## By Entity
-
-### Get a entity by name
+### search entity by name
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/entities?type=place&name=madrid*
@@ -364,7 +364,7 @@ Sample Response:
 }
 ```
 
-### Get the domains where an entity appears
+### search domains where an entity appears
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/entities/<709264>/domains?sort=-times
@@ -400,7 +400,7 @@ Sample Response:
 }
 ```
 
-### Get the documents where an entity appears
+### search documents where an entity appears
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/entities/<709264>/documents?sort=-times
@@ -437,10 +437,10 @@ Sample Response:
 ```
 
 
-### Get other places (entities) related to a place (entity) in documents of a domain
+### search places (entities) related to a given place (entity) in documents of a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/entities/<709264>/relations?range=place&document.domain=iswc2015
+curl -i -X GET http://epnoi.org/api/v1/entities/<709264>/relations?range=place&document.domain.uri=709264
 ```
 
 Response:
