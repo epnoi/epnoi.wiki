@@ -1,6 +1,6 @@
 ## By Domain
 
-### Number of documents and other details of a domain
+### details
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>
@@ -21,7 +21,7 @@ Sample Response:
 }
 ```
 
-### List of documents of a domain
+### list of documents
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/documents
@@ -33,8 +33,8 @@ Sample Response:
 {
 	"documents": [
 		{
-			"title": "Toward Evaluating Lighting Design Interface Paradigms for Novice Users",
-			"uri": "/documents/223921102"
+			"title": "Variational Harmonic Maps for Space Deformation",
+			"uri": "/documents/223921133"
 		},
 		{
 			"title": "Toward clearer skies: Challenges in regulating transboundary haze in Southeast Asia",
@@ -45,7 +45,7 @@ Sample Response:
 }
 ```
 
-### List of topics of a domain
+### list of topics
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/topics
@@ -70,7 +70,7 @@ Sample Response:
 ```
 
 
-### List of organizations (entities) of a domain
+### list of organizations (entities)
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/entities?type=organization
@@ -95,7 +95,7 @@ Sample Response:
 ```
 
 
-### List of semantic relations discovered in a domain
+### list of semantic relations
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/relations?type=semantic
@@ -135,7 +135,7 @@ Sample Response:
 
 
 
-### Sorted list of terms discovered in a domain by frequency
+### sorted list of terms by frequency
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/terms?sort=-times
@@ -244,7 +244,7 @@ Response:
 
 ## By Topic
 
-### Get Sorted list of documents containing a topic
+### Get the sorted list of documents containing a topic
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/topics/<2052>/documents?sort=-rate
@@ -276,7 +276,7 @@ Response:
 }
 ```
 
-### Get top ten words of a topic
+### Get the top ten words of a topic
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/v1/topics/<2052>/words?sort=-rate&limit=10
@@ -289,18 +289,22 @@ Response:
 	"words": [
 		{
 			"uri": "/words/709264",
+			"value": "symmetry",
 			"rate": 0.38647
 		},
 		{
 			"uri": "/words/54413",
+			"value": "system",
 			"rate": 0.27234
 		},
 		{
 			"uri": "/words/823812",
+			"value": "algorithm",
 			"rate": 0.10828
 		},
 		{
 			"uri": "/words/124531",
+			"value": "procedure"
 			"rate": 0.04291
 		}
 		..
@@ -346,18 +350,22 @@ Sample Response:
 {
 	"domains": [
 		{
+			"name": "iswc2015",
 			"uri": "/domains/709264",
 			"times": 791
 		},
 		{
+			"name": "siggraph2006",
 			"uri": "/domains/54413",
 			"times": 552
 		},
 		{
+			"name": "acmCCS2015",
 			"uri": "/domains/823812",
 			"times": 323
 		},
 		{
+			"name": "acLing2015",
 			"uri": "/domains/124531",
 			"times": 292
 		}
@@ -378,18 +386,22 @@ Sample Response:
 {
 	"documents": [
 		{
+			"title": "Using Sensor Metadata Streams to Identify Topics of Local Events in the City",
 			"uri": "/documents/709264",
 			"times": 111
 		},
 		{
+			"title": "StarSum: A Simple Star Graph for Multi-document Summarization",
 			"uri": "/documents/54413",
 			"times": 87
 		},
 		{
+			"title": "When Relevance Judgement is Happening? An EEG-based Study",
 			"uri": "/documents/823812",
 			"times": 80
 		},
 		{
+			"title": "Search Engine Evaluation based on Search Engine Switching Prediction",
 			"uri": "/documents/124531",
 			"times": 25
 		}
