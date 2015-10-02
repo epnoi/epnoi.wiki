@@ -4,7 +4,7 @@ Epnoi API provides programmatic access to UIA functionality and content. Version
 
 The API is both WS-REST following the *Hypermedia As The Engine Of Application State* (HATEOAS) principle and Graph Query interface. Currently, return format for all endpoints is [JSON](http://json.org).  
 
-Some details about resources and operations will be introduced. However, if you are impatient like me, you can follow this [5-steps-guide](https://github.com/fitash/epnoi/wiki/Api5StepsGuide) to start adding and exploring documents.
+Some details about resources and operations are presented below. However, if you are impatient like me, you can follow this [5-steps-guide](https://github.com/fitash/epnoi/wiki/Api5StepsGuide) to start adding and exploring documents.
 
 ## Resources
 
