@@ -10,9 +10,9 @@ Some details about resources and operations are presented below. However, if you
 
 ![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-uia-resources900x700.png)  
 
-
-
 ## Endpoints
+
+You directly can see some [common searches](https://github.com/fitash/epnoi/wiki/ApiCommonSearches) using this service.
 
 ### Sources
 A `Source` may be a folder, a compressed file, an oai-pmh server or a rss server
