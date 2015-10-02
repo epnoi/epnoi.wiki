@@ -19,9 +19,6 @@ Sample Response:
 		{
 			"name": "iswc2014",
 			"uri": "/domains/132200"
-		},
-		{
-			//more records...
 		}
 	]
 }
@@ -67,9 +64,6 @@ Sample Response:
 		{
 			"title": "Toward clearer skies: Challenges in regulating transboundary haze in Southeast Asia",
 			"uri": "/documents/400921102"
-		},
-		{
-			//more records...
 		}
 	]
 }
@@ -93,9 +87,6 @@ Sample Response:
 		{
 			"sample": "symmetr,toward,higher,accord,bottom,match,comment,label,global,account",
 			"uri": "/topics/5109991223"
-		},
-		{
-			//more records...
 		}
 	]
 }
@@ -120,9 +111,6 @@ Sample Response:
 		{
 			"name": "Ontology_Engineering_Group",
 			"uri": "/entities/2239991223"
-		},
-		{
-			//more records...
 		}
 	]
 }
@@ -161,9 +149,6 @@ Sample Response:
 				"value": "graduate_school",
 				"uri": "terms/43223001"
 			}
-		},
-		{
-			//more records...
 		}
 	]
 }
@@ -191,9 +176,6 @@ Sample Response:
 			"name": "sense",
 			"times": 72,
 			"uri": "/terms/342210933"
-		},
-		{
-			//more records...
 		}
 	]
 }
@@ -218,9 +200,6 @@ Sample Response:
 		{
 			"title": "Toward clearer skies: Challenges in regulating transboundary haze in Southeast Asia",
 			"uri": "/documents/400921102"
-		},
-		{
-			//more records...
 		}
 	]	
 }
@@ -276,9 +255,6 @@ Response:
 			"uri": "/topics/4434",
 			"rate": 0.32291
 		}
-		{
-			//more records...
-		}
 	]	
 }
 ```
@@ -314,9 +290,6 @@ Response:
 			"title": "A Versatile HDR Video Production System",
 			"uri": "/documents/437921102",
 			"rate": 0.78828
-		},
-		{
-			//more records...
 		}
 	]	
 }
@@ -352,9 +325,6 @@ Response:
 			"uri": "/words/124531",
 			"value": "procedure",
 			"rate": 0.04291
-		},
-		{
-			//more records...
 		}
 	]	
 }
@@ -378,9 +348,6 @@ Sample Response:
 		{
 			"name": "madrid_arena",
 			"uri": "/entities/883732"
-		},
-		{
-			//more records...
 		}
 	]	
 }
@@ -416,9 +383,6 @@ Sample Response:
 			"name": "acLing2015",
 			"uri": "/domains/124531",
 			"times": 292
-		},
-		{
-			//more records...
 		}
 	]	
 }
@@ -454,9 +418,6 @@ Sample Response:
 			"title": "Search Engine Evaluation based on Search Engine Switching Prediction",
 			"uri": "/documents/124531",
 			"times": 25
-		},
-		{
-			//more records...
 		}
 	]	
 }
@@ -515,9 +476,6 @@ Response:
 			"document" : {
 				"uri" : "/documents/2223323"
 			}
-		},
-		{
-			//more records...
 		}
 	]	
 }
