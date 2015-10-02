@@ -1,9 +1,35 @@
-## By Domain
+All the request can use these [common parameters](https://github.com/fitash/epnoi/wiki/ApiCommonSearches).
 
-### details
+
+### search a domain by name
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>
+curl -i -X GET http://epnoi.org/api/v1/domains?name=iswc*
+```
+
+Sample Response:
+
+``` json
+{
+	"domains": [
+		{
+			"name": "iswc2015"
+			"uri": "/domains/133203"
+		},
+		{
+			"name": "iswc2014"
+			"uri": "/domains/132200"
+		},
+		..
+	]
+}
+```
+
+
+### get details of a domain
+
+``` sh
+curl -i -X GET http://epnoi.org/api/v1/domains/<133203>
 ```
 
 Sample Response:
@@ -21,10 +47,10 @@ Sample Response:
 }
 ```
 
-### list of documents
+### list of documents in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/documents
+curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/documents
 ```
 
 Sample Response:
@@ -45,10 +71,10 @@ Sample Response:
 }
 ```
 
-### list of topics
+### list of topics discovered in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<iswc2015>/topics
+curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/topics
 ```
 
 Sample Response:
