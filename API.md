@@ -14,6 +14,17 @@ Some details about resources and operations are presented below. However, if you
 
 ## Endpoints
 
+### Sources
+A `Source` may be a folder, a compressed file, an oai-pmh server or a rss server
+- [`GET` sources](https://github.com/fitash/epnoi/wiki/ApiSourcesGet)
+- [`GET` sources/{id}](https://github.com/fitash/epnoi/wiki/ApiSourcesIdGet)
+- [`PUT` sources](https://github.com/fitash/epnoi/wiki/ApiSourcesPut)
+- [`PUT` sources/{id}](https://github.com/fitash/epnoi/wiki/ApiSourcesIdPut)
+- [`POST` sources/](https://github.com/fitash/epnoi/wiki/ApiSourcesPost)
+- [`DELETE` sources](https://github.com/fitash/epnoi/wiki/ApiSourcesDelete)
+- [`DELETE` sources/{id}](https://github.com/fitash/epnoi/wiki/ApiSourcesIdDelete)
+
+
 ### Domains
 A `Domain` is a group of `Documents`
 - [`GET` domains](https://github.com/fitash/epnoi/wiki/ApiDomainsGet)
