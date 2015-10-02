@@ -3,7 +3,7 @@
 ### Number of documents and other details of a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/myDomain
+curl -i -X GET http://epnoi.org/api/v1/domains/<myDomain>
 ```
 
 ### List of documents of a domain
