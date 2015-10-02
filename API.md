@@ -1,4 +1,4 @@
-# epnoi API
+# EPNOI API
 
 Epnoi API provides programmatic access to UIA functionality and content. Version 1 of the API provides an initial set of functionalities to include `sources`, create `domains` with `documents` and extract useful information such as: `entities`, `terms`, `relations` and `topics` from them.   
 
