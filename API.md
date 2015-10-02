@@ -15,7 +15,7 @@ Some details about resources and operations are presented below. However, if you
 You directly can see some [common searches](https://github.com/fitash/epnoi/wiki/ApiCommonSearches) using this service.
 
 ### Sources
-A `Source` may be a folder, a compressed file, an oai-pmh server or a rss server
+A `Source` may be a folder, a compressed file, a OAI-PMH server or a RSS server
 - [`GET` sources](https://github.com/fitash/epnoi/wiki/ApiSourcesGet)
 - [`GET` sources/{id}](https://github.com/fitash/epnoi/wiki/ApiSourcesIdGet)
 - [`PUT` sources](https://github.com/fitash/epnoi/wiki/ApiSourcesPut)
