@@ -6,7 +6,7 @@ We have the documents packed in a zip file in *dropbox* or in a ftp server or in
 ``` sh
 curl -i -X POST -d "{ 'name': 'myFirstSource', 'url':'https://dl.dropboxusercontent.com/u/111111/corpus.zip'}" http://epnoi.org/api/v1/sources
 ```  
-At this point, both hoarder and harvester tasks will be initialized to download and to extract the file adding the `documents` in the system.
+At this point, both hoarder and harvester tasks will be initialized to download and to extract the file adding the inner `documents` in the system.
     
 ## 2. Create the `domain`
 At the same time or after, we can create a `domain` with all the `documents` downloaded from that `source`:  
