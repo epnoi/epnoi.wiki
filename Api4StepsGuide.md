@@ -1,4 +1,3 @@
-# 4-Steps-Guide
 
 This guide is for impatients, like me, so here you have all the information to add documents and explore them quickly. Let's go!
 
