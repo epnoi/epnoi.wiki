@@ -1,5 +1,5 @@
 
-This guide is for impatients, like me, so here you have all the information to add documents and explore them quickly. Let's go!
+This guide is for impatients, so here you have all the information to add documents and explore them quickly. Let's go!
 
 ## 1. Create the `source`
 We have the documents packed in a zip file in *dropbox* or in a ftp server or in a shared folder in LAN. So, you need to create a new `source` with that url:  
