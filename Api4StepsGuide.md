@@ -30,4 +30,4 @@ curl -i -X PUT -d "{'status':'close'}" http://epnoi.org/api/v1/domains/myFirstDo
 ## 4. Explore!!    
 
 When the system perform the analyzing and learning tasks, you'll can to check the `entities`, `topics`, `terms`, `relations` and more elements in that `domain`.  
-See some of the [tipical requests](https://github.com/fitash/epnoi/wiki/ApiTipicalRequests) used.
+See some of the [common requests](https://github.com/fitash/epnoi/wiki/ApiTipicalRequests) to be inspired.
