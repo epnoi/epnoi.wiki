@@ -2,7 +2,7 @@
 
 Epnoi API provides programmatic access to UIA functionality and content. Version 1 of the API provides an initial set of functionalities to include `sources`, create `domains` with `documents` and extract useful information such as: `entities`, `terms`, `relations` and `topics` from them.   
 
-The API is both WS-REST following the *Hypermedia As The Engine Of Application State* (HATEOAS) principle and Graph Query interface. Currently, return format for all endpoints is [JSON](http://json.org).  
+The API is both a WS-REST following the *Hypermedia As The Engine Of Application State* (HATEOAS) principle and a Graph Query interface. Currently, return format for all endpoints is [JSON](http://json.org).  
 
 Some details about resources and operations are presented below. However, if you are impatient like me, you can follow this [4-steps-guide](https://github.com/fitash/epnoi/wiki/Api4StepsGuide) to start adding and exploring documents.
 
