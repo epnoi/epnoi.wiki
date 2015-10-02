@@ -28,7 +28,6 @@ curl -i -X PUT -d "{'status':'close'}" http://epnoi.org/api/v1/domains/myFirstDo
 ```
 
 ## 4. Explore!!    
-Once all documents are harvested, we can explore the `domain`. To check   
 
-When the system end the analyzing and learning process, you'll can to discover `entities`, `topics`, `terms`, `relations` and more in that `domain`.  
+When the system perform the analyzing and learning tasks, you'll can to check the `entities`, `topics`, `terms`, `relations` and more elements in that `domain`.  
 See some of the [tipical requests](https://github.com/fitash/epnoi/wiki/ApiTipicalRequests) used.
