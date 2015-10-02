@@ -22,7 +22,7 @@ First, check how many of them have been added to the `domain` in a time:
 curl -i -X GET  http://epnoi.org/api/v1/domains/myFirstDomain?fields=size
 ```
 
-And, when it will be full, close it:  
+And, when it will be complete, close it:  
 ``` sh
 curl -i -X PUT -d "{'status':'close'}" http://epnoi.org/api/v1/domains/myFirstDomain
 ```
