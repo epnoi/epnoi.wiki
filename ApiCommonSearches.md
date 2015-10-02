@@ -21,7 +21,7 @@ Sample Response:
 			"uri": "/domains/132200"
 		},
 		{
-
+			//more records...
 		}
 	]
 }
@@ -69,7 +69,7 @@ Sample Response:
 			"uri": "/documents/400921102"
 		},
 		{
-
+			//more records...
 		}
 	]
 }
@@ -95,7 +95,7 @@ Sample Response:
 			"uri": "/topics/5109991223"
 		},
 		{
-
+			//more records...
 		}
 	]
 }
@@ -122,7 +122,7 @@ Sample Response:
 			"uri": "/entities/2239991223"
 		},
 		{
-
+			//more records...
 		}
 	]
 }
@@ -163,7 +163,7 @@ Sample Response:
 			}
 		},
 		{
-
+			//more records...
 		}
 	]
 }
@@ -193,7 +193,7 @@ Sample Response:
 			"uri": "/terms/342210933"
 		},
 		{
-
+			//more records...
 		}
 	]
 }
@@ -220,6 +220,7 @@ Sample Response:
 			"uri": "/documents/400921102"
 		},
 		{
+			//more records...
 		}
 	]	
 }
@@ -276,6 +277,7 @@ Response:
 			"rate": 0.32291
 		}
 		{
+			//more records...
 		}
 	]	
 }
@@ -312,8 +314,9 @@ Response:
 			"title": "A Versatile HDR Video Production System",
 			"uri": "/documents/437921102",
 			"rate": 0.78828
-		}
+		},
 		{
+			//more records...
 		}
 	]	
 }
@@ -347,10 +350,11 @@ Response:
 		},
 		{
 			"uri": "/words/124531",
-			"value": "procedure"
+			"value": "procedure",
 			"rate": 0.04291
-		}
+		},
 		{
+			//more records...
 		}
 	]	
 }
@@ -376,6 +380,7 @@ Sample Response:
 			"uri": "/entities/883732"
 		},
 		{
+			//more records...
 		}
 	]	
 }
@@ -411,8 +416,9 @@ Sample Response:
 			"name": "acLing2015",
 			"uri": "/domains/124531",
 			"times": 292
-		}
+		},
 		{
+			//more records...
 		}
 	]	
 }
@@ -448,8 +454,9 @@ Sample Response:
 			"title": "Search Engine Evaluation based on Search Engine Switching Prediction",
 			"uri": "/documents/124531",
 			"times": 25
-		}
+		},
 		{
+			//more records...
 		}
 	]	
 }
@@ -510,6 +517,7 @@ Response:
 			}
 		},
 		{
+			//more records...
 		}
 	]	
 }
