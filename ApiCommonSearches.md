@@ -13,11 +13,11 @@ Sample Response:
 {
 	"domains": [
 		{
-			"name": "iswc2015"
+			"name": "iswc2015",
 			"uri": "/domains/133203"
 		},
 		{
-			"name": "iswc2014"
+			"name": "iswc2014",
 			"uri": "/domains/132200"
 		},
 		..
