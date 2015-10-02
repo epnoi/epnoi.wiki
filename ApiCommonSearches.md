@@ -1,4 +1,4 @@
-All the request can use these [common parameters](https://github.com/fitash/epnoi/wiki/ApiCommonSearches).
+All the request can use these [common parameters](https://github.com/fitash/epnoi/wiki/ApiCommonParameters).
 
 
 ### search a domain by name
