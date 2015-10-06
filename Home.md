@@ -1,6 +1,6 @@
-Welcome to **Epnoi**, an open-source, content-based recommender system powered by semantics algorithms.  
+Welcome to **epnoi**, an unified information access middleware which objective is to increase the awareness and simplify the search of relevant content in situations where multiple heterogeneous non-structured information sources are involved.
 
-This wiki is the main source of documentation for developers contributing to the **Epnoi** project. If this is your first time hearing about **Epnoi**, we recommend starting with the **[DrInventor](http://drinventor.eu)** website.  
+This wiki is the main source of documentation for developers either using or contributing to the **epnoi** project. If this is your first time hearing about **epnoi**, we recommend starting with the **[DrInventor](http://drinventor.eu)** website.  
 
 This work is funded by the EC-funded project DrInventor ([www.drinventor.eu](www.drinventor.eu)).   
 
