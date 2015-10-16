@@ -2,7 +2,7 @@
         
 *** 
 
-**epnoi** is a system composed by a set of loosely-coupled [modules](https://github.com/epnoi/epnoi/wiki/Modules) connected by 
+**epnoi** is a system composed by a loosely-coupled set of [modules](https://github.com/epnoi/epnoi/wiki/Modules) connected by 
 an [event bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) using standardized data protocols and formats.   
 
 ![architecture](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-system900x700.png)
@@ -14,7 +14,7 @@ information and the existing one.
  
 This content-based recommender system is updated with both gathered and submitted information handling the following 
 resources: [source](https://github.com/epnoi/epnoi/wiki/ResourceSource), [domain](https://github.com/epnoi/epnoi/wiki/ResourceDomain), 
-[document](https://github.com/epnoi/epnoi/wiki/ResourceDocument), [text](https://github.com/epnoi/epnoi/wiki/ResourceText), 
+[document](https://github.com/epnoi/epnoi/wiki/ResourceDocument), [item](https://github.com/epnoi/epnoi/wiki/ResourceItem), 
 [part](https://github.com/epnoi/epnoi/wiki/ResourcePart), [topic](https://github.com/epnoi/epnoi/wiki/ResourceTopic), 
 [relation](https://github.com/epnoi/epnoi/wiki/ResourceRelation) and [word](https://github.com/epnoi/epnoi/wiki/ResourceWord).
 ![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources900x700.png) 
