@@ -2,6 +2,6 @@
         
 *** 
 
-# Setup Guide
+# First Steps
 
 These are the first steps to get install epnoi in your host...
