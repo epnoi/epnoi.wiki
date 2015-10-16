@@ -1,5 +1,5 @@
-[*home*](https://github.com/epnoi/epnoi/Wiki)  
-
+[*home*](https://github.com/epnoi/epnoi/wiki)->[*setup-guide*](https://github.com/epnoi/epnoi/Setup-Guide)  
+        
 *** 
 
 # Setup Guide
