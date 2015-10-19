@@ -18,15 +18,13 @@ Except special cases, the message is a JSON text string with only one field: `ur
 }
 ```
 
-So, for example, the message associated to the creation of a new *source* may be: 
+So, for example, the message associated to the creation of a new *source*, i.e. *routing_key=*`source.new`, may be: 
 
 ``` json
 { 
   "uri": "http://epnoi.org/sources/2233-23238-212-23",
 }
 ```
-
-and the *routing_key* will be: `source.new`.
 
 #### Special Cases
 
