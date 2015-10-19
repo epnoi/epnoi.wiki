@@ -22,8 +22,15 @@ Each of these modules has specific responsibilities:
 - **watcher**: check that everything is correct
  
 This content-based recommender system is updated with both gathered and submitted information handling the following 
-resources: [source](https://github.com/epnoi/epnoi/wiki/ResourceSource), [domain](https://github.com/epnoi/epnoi/wiki/ResourceDomain), 
-[document](https://github.com/epnoi/epnoi/wiki/ResourceDocument), [item](https://github.com/epnoi/epnoi/wiki/ResourceItem), 
-[part](https://github.com/epnoi/epnoi/wiki/ResourcePart), [topic](https://github.com/epnoi/epnoi/wiki/ResourceTopic), 
-[relation](https://github.com/epnoi/epnoi/wiki/ResourceRelation) and [word](https://github.com/epnoi/epnoi/wiki/ResourceWord).
+[resources](https://github.com/epnoi/epnoi/wiki/Resource): 
+- **source**: repository of documents 
+- **domain**: logical grouping of documents
+- **document**: logic entity that includes meta-information and content of a resource
+- **item**: textual content of a document
+- **part**: section of a item
+- **topic**: sorted list of the most representative words of a text
+- **relation**: associative or semantic link between two words
+- **word**: term, entity or any other textual unit that composes a text
+
+
 ![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources900x700.png) 
