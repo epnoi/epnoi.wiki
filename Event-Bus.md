@@ -38,12 +38,18 @@ Our ***routing_key*** consists of three words (two dots). The first two words ar
 The first one describes the ***resource***, i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*. 
 The second one is the ***action*** executed on the resource, i.e. *new*, *deleted* or *updated*. 
 The third one is the ***status*** of the action, i.e. *clear*, *opened*, *closed*, *modified*, *stable* or *set. (More details 
-about the states of a resource [here](https://github.com/epnoi/epnoi/wiki/ResourceStates)) 
+about the states [here](https://github.com/epnoi/epnoi/wiki/ResourceStates)) 
 
 ![event-bus-message](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-eventbus-message900x700.png)
 
-The ***topic binding*** *key* must also be in the same form. Thus, a message sent with a particular *routing_key* will be delivered 
-to all the queues that are bound with a matching *binding_key*. There are two important special cases for *binding_keys* words:  
+### Binding Key
+
+A *exchange* is bound to *queues* through *binding_keys* composed by a ***topic*** and a ***group*** ***key***.
+
+The ***topic binding*** *key* must be in the same form of the *routing_key*. Thus, a message sent with a particular *routing_key* will be delivered 
+to all the *queues* that are bound with a matching *binding_key*. 
+
+There are two important special cases for *binding_keys* words:  
 - \* (star): can substitute for exactly one word. (e.g. `*.new` listen for all new resources without state)  
 - \# (hash): can substitute for zero or more words. (e.g `document.#` listen for all the actions and states of the *document* resource)
 
