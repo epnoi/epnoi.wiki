@@ -21,28 +21,80 @@ standard to avoid any cross-platform problem and any dependency to the selected 
 following elements: *exchange*, *queue* and *routing_key*. 
 
 The *producer* module sends a message to the ***event-bus-exchange*** element, instead of a ***queue***, along with a ***routing_key***. 
-That *exchange* is bound to *queues* through ***topic*** and ***group*** ***bindings*** for each module. A ***topic binding*** is 
-a directive indicating what messages should be routed from an *exchange* to a *queue*. The ***group binding*** allow system delivers 
-a message only to one consumer sharing the same *group* value, getting a dynamic distribution of load between them. 
+That *exchange* is bound to *queues* through ***topic*** and ***group*** ***bindings*** for each module. 
+
+A ***topic binding*** is a directive indicating what messages should be routed from an *exchange* to a *queue*. 
+The ***group binding*** allow system delivers a message only to one consumer sharing the same *group* value, 
+getting a dynamic distribution of load between them. 
 
 Message consumers attach to a *queue* by these values and receive messages from the *queue* that is bound to an *exchange*.
 
-
-![event-bus-exchange](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-exchange900x700.png)
-
 Messages sent to a event bus can't have an arbitrary *routing_key* - it must be a list of words, delimited by dots. 
-The *routing_key* consists of three words (two dots). The first one describes the resource (e.g. *document*, *domain*, *entity* ..). 
-The second one is the action over the resource, i.e. *new*, *delete* and *update*. And the third one is the status of 
-the action, e.g. *open*, *close* ..
+Our ***routing_key*** consists of three words (two dots). The first two words are *mandatory* and the third one is *optional*. 
+The first one describes the ***resource***, i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*. 
+The second one is the ***action*** executed on the resource, i.e. *new*, *deleted* or *updated*. 
+The third one is the ***status*** of the action, i.e. *clear*, *opened*, *closed*, *modified*, *stable* or *set. (More details 
+about the states of a resource [here](https://github.com/epnoi/epnoi/wiki/ResourceStates)) 
 
 ![event-bus-message](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-eventbus-message900x700.png)
 
-The ***topic*** *binding_key* must also be in the same form. Thus, a message sent with a particular routing key will be delivered 
-to all the queues that are bound with a matching binding key. There are two important special cases for *binding_keys*:  
-- \* (star): can substitute for exactly one word.  
-- \# (hash): can substitute for zero or more words.
-
-
+The ***topic binding*** *key* must also be in the same form. Thus, a message sent with a particular *routing_key* will be delivered 
+to all the queues that are bound with a matching *binding_key*. There are two important special cases for *binding_keys* words:  
+- \* (star): can substitute for exactly one word. (e.g. `*.new` listen for all new resources without state)  
+- \# (hash): can substitute for zero or more words. (e.g `document.#` listen for all the actions and states of the *document* resource)
 
 Considering only systems that offer persistence and replication as well as routing, delaying, and re-delivering implementing 
 AMQP protocol, the message broker selected is ***[RabbitMQ](http://www.rabbitmq.com)***.
+
+### Scenarios
+
+In order to understand the behaviour of the event-bus consider the following scenarios:  
+
+![event-bus-exchange](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-exchange900x700.png)
+
+#### Different 'topic' and ' group'
+
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.deleted`
+- *group_B* = `modeler`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only the Consumer1 will receive the message. 
+ If the message has the *routing_key* equals to `document.deleted`, then only the Consumer2 will receive the message. 
+ The consumers here are listening for different messages.
+
+#### Same 'topic', different 'group'
+
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.new`
+- *group_B* = `modeler`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, both consumers, Consumer1 and Consumer2, 
+will receive the same message. Now the message has been ***duplicated*** to be read for the consumers. 
+
+#### Different 'topic', same 'group'
+
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.delete`
+- *group_B* = `harvester`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only the Consumer1 will receive the message. When
+ the message has a *routing_key* equals to `document.delete` then the Consumer2 will receive it. The consumers here are listening for 
+ different messages. The common *group* has no effect because the *topics* are different.
+
+
+#### Same 'topic' and 'group'
+
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.new`
+- *group_B* = `harvester`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only one of the consumers will receive the message. 
+By default, a *round-robin* approach is defined to dispatch this type of messages. 
