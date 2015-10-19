@@ -50,7 +50,7 @@ The ***topic binding*** *key* must be in the same form of the *routing_key*. Thu
 to all the *queues* that are bound with a matching *binding_key*. 
 
 There are two important special cases for *binding_keys* words:  
-- \* : can substitute for exactly one word. (e.g. `*.new` listen for all new resources without state)  
+- \* : can substitute for exactly one word. (e.g. `*.new` listen for all the new resources without state)  
 - **\#**: can substitute for zero or more words. (e.g `document.#` listen for all the actions and states of the *document* resource)
 
 Considering only systems that offer persistence and replication as well as routing, delaying, and re-delivering implementing 
@@ -62,7 +62,7 @@ In order to understand the behaviour of the event-bus consider the following sce
 
 ![event-bus-exchange](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-exchange900x700.png)
 
-#### Different 'topic' and ' group'
+#### Scenario 1: Different 'topic' and ' group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`
@@ -74,7 +74,7 @@ Then, when the Producer sends a message with the *routing_key* equals to `docume
  If the message has the *routing_key* equals to `document.deleted`, then only the Consumer2 will receive the message. 
  The consumers here are listening for different messages.
 
-#### Same 'topic', different 'group'
+#### Scenario 2: Same 'topic', different 'group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`
@@ -85,7 +85,7 @@ In this case, the *binding_keys* may be:
 Then, when the Producer sends a message with the *routing_key* equals to `document.new`, both consumers, Consumer1 and Consumer2, 
 will receive the same message. Now the message has been ***duplicated*** to be read for the consumers. 
 
-#### Different 'topic', same 'group'
+#### Scenario 3: Different 'topic', same 'group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`
@@ -98,7 +98,7 @@ Then, when the Producer sends a message with the *routing_key* equals to `docume
  different messages. The common *group* has no effect because the *topics* are different.
 
 
-#### Same 'topic' and 'group'
+#### Scenario 4: Same 'topic' and 'group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`
