@@ -4,13 +4,13 @@
         
 *** 
 
-Following a publisher/subscriber paradigm, all the modules can publish and read **events** to notify and to be notified
-of the system state. 
+Following a publisher/subscriber approach, all the modules in the system can publish and read **events** to notify and to be notified
+about the system state. 
 
 ![event-bus](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus900x700.png)
 
-Thus,for example, when a new ***source*** is added, a new event is published by the **api** module. This event will be 
-read by the **hoarder** module to begin to download documents from that new location. Also, the **watcher** module will 
+For example, when a new ***source*** is added, a new event is published by the **api** module. This event will be 
+read by the **hoarder** module to begin to download *documents* from that new location. Also, the **watcher** module will 
 read that event to create a new *domain* associated to that source. Thus, the system flow is not unique and is not 
 directly implemented, instead parallel and emergent flows can appear according to particular actions from modules.       
 
@@ -29,8 +29,12 @@ getting a dynamic distribution of load between them.
 
 Message consumers attach to a *queue* by these values and receive messages from the *queue* that is bound to an *exchange*.
 
+### Routing Key
+
 Messages sent to a event bus can't have an arbitrary *routing_key* - it must be a list of words, delimited by dots. 
+
 Our ***routing_key*** consists of three words (two dots). The first two words are *mandatory* and the third one is *optional*. 
+
 The first one describes the ***resource***, i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*. 
 The second one is the ***action*** executed on the resource, i.e. *new*, *deleted* or *updated*. 
 The third one is the ***status*** of the action, i.e. *clear*, *opened*, *closed*, *modified*, *stable* or *set. (More details 
