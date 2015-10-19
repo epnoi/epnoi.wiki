@@ -45,6 +45,7 @@ Our ***routing_key*** consists of two mandatory words (one dots).
 ![event-bus-message](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-eventbus-message900x700.png)
 
 - ***resource***: type of entity,  i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*.
+(More details [here](https://github.com/epnoi/epnoi/wiki/Resources))
 - ***action***: operation executed on this resource, i.e. *new*, *deleted*, *open*, *close*, *observe* or *analyze*.
 (More details [here](https://github.com/epnoi/epnoi/wiki/ResourceStates))
 
