@@ -31,8 +31,9 @@ Message consumers attach to a *queue* by these values and receive messages from 
 
 ### Message
 
-The content of a message can be a *string of characters* or an *array of bytes*. Depending of the type of event, i.e. the *routing key*, it 
-will be one of them. The list of available messages is detailed [here](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages).
+The content of the message can be a string of characters or an array of bytes. 
+
+Depending of the type of event, i.e. the *routing key*, it will be one of them. The list of available messages is detailed [here](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages).
 
 
 ### Routing Key
