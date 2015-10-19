@@ -1,4 +1,7 @@
-[*home*](https://github.com/epnoi/epnoi/wiki)->[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)  
+[*home*](https://github.com/epnoi/epnoi/wiki)->
+[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)->
+[*resources*](https://github.com/epnoi/epnoi/wiki/Resources)->
+[*states*](https://github.com/epnoi/epnoi/wiki/Resource-States)    
         
 *** 
 
@@ -11,20 +14,20 @@ or a [topic](https://github.com/epnoi/epnoi/wiki/Resource-Topic),
 or a [relation](https://github.com/epnoi/epnoi/wiki/Resource-Relation),
 or a [word](https://github.com/epnoi/epnoi/wiki/Resource-Word). 
 
-As previously mentioned, three types of operations can be executed on a resource: *new*, *delete* and *update*.
+The operations that can be executed on a resource are: *new*, *delete*, *open*, *close*, *observe* and *analyze*. 
+More details [here](https://github.com/epnoi/epnoi/wiki/Resource-Actions)
 
-Then, a resource, at a time, may be in one of the following states:
+Thus, a resource, at a time, may be in one of the following states:
   
-- **clear**: initial state. A resource starts in this state.
-- **opened**: when a resource is modified from its previous state. 
-- **closed**: 
+- **clear**: initial state. A new resource starts in this state.
+- **opened**: some changes are being executed on the resource. 
+- **closed**: all planned changes have been done.
+- **observed**: an analysis is being executed on the resource. 
+- **analyzed**: the analysis has been done. 
 
 
 The state-machine describing that behaviour is:
 
-![domain-states](https://dl.dropboxusercontent.com/u/299257/epnoi/images/domain-states900x700.png)
+![domain-states](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resource-states900x700.png)
 
-
-
-
-
+Only the actions changing the state of the resource are drawn.

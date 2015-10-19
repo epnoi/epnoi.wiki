@@ -1,7 +1,7 @@
-[*home*](https://github.com/epnoi/epnoi/wiki)
-->[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)
-->[*event-bus*](https://github.com/epnoi/epnoi/wiki/Event-Bus)
-->[*event-bus-msgs*](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages)
+[*home*](https://github.com/epnoi/epnoi/wiki)->
+[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)->
+[*event-bus*](https://github.com/epnoi/epnoi/wiki/Event-Bus)->
+[*message*](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages)
         
 *** 
 
