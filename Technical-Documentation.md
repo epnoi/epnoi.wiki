@@ -22,7 +22,7 @@ Each of these modules has specific responsibilities:
 - **[watcher](https://github.com/epnoi/epnoi/wiki/ModuleWatcher)**: check that everything is correct
  
 This content-based recommender system is updated with both gathered and submitted information handling the following 
-[resources](https://github.com/epnoi/epnoi/wiki/Resource):
+**resources**:
  
 ![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources900x700.png) 
  
