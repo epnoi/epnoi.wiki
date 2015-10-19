@@ -1,1 +1,0 @@
-![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/domain-states900x700.png)  
