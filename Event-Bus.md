@@ -9,23 +9,23 @@ of the system state.
 
 ![event-bus](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus900x700.png)
 
-Thus,for example, when a new *source* is added, a new event is published by the **api** module. This event will be 
+Thus,for example, when a new ***source*** is added, a new event is published by the **api** module. This event will be 
 read by the **hoarder** module to begin to download documents from that new location. Also, the **watcher** module will 
-read that event to create a new *domain* associated to that source. As you can see, the system flow is not unique and is not 
+read that event to create a new *domain* associated to that source. Thus, the system flow is not unique and is not 
 directly implemented, instead parallel and emergent flows can appear according to particular actions from modules.       
 
 ![event-bus-sample](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-sample900x700.png)
 
 We use ***Advanced Message Queuing Protocol*** ([AMQP](http://www.amqp.org)) as our messaging 
-standard to avoid any cross-platform problem and any dependency to the selected message broker. 
+standard to avoid any cross-platform problem and any dependency to the selected message broker. This protocol handles the 
+following elements: *exchange*, *queue* and *routing_key*. 
 
-Now, the producer module sends a message to the ***event-bus-exchange*** element, instead of a ***queue***, along with a ***routing_key***. That *exchange* is 
-bound to *queues* through ***topic*** and ***group*** *bindings* for each module. A *topic binding* is a directive indicating what 
-messages should be routed from an *exchange* to a *queue*. 
+The *producer* module sends a message to the ***event-bus-exchange*** element, instead of a ***queue***, along with a ***routing_key***. 
+That *exchange* is bound to *queues* through ***topic*** and ***group*** ***bindings*** for each module. A ***topic binding*** is 
+a directive indicating what messages should be routed from an *exchange* to a *queue*. The ***group binding*** allow system delivers 
+a message only to one consumer sharing the same *group* value, getting a dynamic distribution of load between them. 
 
-Message consumers attach to a *queue* and receive messages from the *queue* 
-that is bound to an *exchange*. Moreover, when two module consumers share the same ***group*** directive, the messages 
-will be only delivered to one of them, allowing a dynamic distribution of load between them.
+Message consumers attach to a *queue* by these values and receive messages from the *queue* that is bound to an *exchange*.
 
 
 ![event-bus-exchange](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-exchange900x700.png)
