@@ -29,6 +29,12 @@ getting a dynamic distribution of load between them.
 
 Message consumers attach to a *queue* by these values and receive messages from the *queue* that is bound to an *exchange*.
 
+### Message
+
+The content of a message can be a *string of characters* or an *array of bytes*. Depending of the type of event, i.e. the *routing key*, it 
+will be one of them. The list of available messages is detailed [here](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages).
+
+
 ### Routing Key
 
 Messages sent to a event bus can't have an arbitrary *routing_key* - it must be a list of words, delimited by dots. 
