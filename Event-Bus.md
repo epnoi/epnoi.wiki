@@ -17,10 +17,13 @@ directly implemented, instead parallel and emergent flows can appear according t
 ![event-bus-sample](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-sample900x700.png)
 
 We use ***Advanced Message Queuing Protocol*** ([AMQP](http://www.amqp.org)) as our messaging 
-standard to avoid any cross-platform problem and any dependency to the selected message broker. Now, the producer module 
-sends a message to the ***event-bus-exchange*** element, instead of a ***queue***, along with a ***routing_key***. That *exchange* is 
+standard to avoid any cross-platform problem and any dependency to the selected message broker. 
+
+Now, the producer module sends a message to the ***event-bus-exchange*** element, instead of a ***queue***, along with a ***routing_key***. That *exchange* is 
 bound to *queues* through ***topic*** and ***group*** *bindings* for each module. A *topic binding* is a directive indicating what 
-messages should be routed from an *exchange* to a *queue*. Message consumers attach to a *queue* and receive messages from the *queue* 
+messages should be routed from an *exchange* to a *queue*. 
+
+Message consumers attach to a *queue* and receive messages from the *queue* 
 that is bound to an *exchange*. Moreover, when two module consumers share the same ***group*** directive, the messages 
 will be only delivered to one of them, allowing a dynamic distribution of load between them.
 
