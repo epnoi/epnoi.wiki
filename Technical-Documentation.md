@@ -1,41 +1,122 @@
-[*home*](https://github.com/epnoi/epnoi/wiki)->[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)  
+[*home*](https://github.com/epnoi/epnoi/wiki)
+->[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)
+->[*event-bus*](https://github.com/epnoi/epnoi/wiki/Event-Bus)
         
 *** 
 
-**epnoi** is a system composed by a loosely-coupled set of **modules** connected by 
-an [event bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) using standardized data protocols and formats.   
+Following a publisher/subscriber approach, all the modules in the system can publish and read **events** to notify and to be notified
+about the system state. 
 
-![architecture](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-system900x700.png)
+![event-bus](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus900x700.png)
 
-It follows a ***Staged Event-Driven Architecture*** ([SEDA](http://www.eecs.harvard.edu/~mdw/proj/seda/)) that decomposes the flow 
-into a set of stages connected by queues. When a new research content is published or modified from a remote source, or when someone 
-upload a new document using the API, a new event is considered in the system to update or to create the relationships between this new 
-information and the existing one. 
+For example, when a new ***source*** is added, a new event is published by the **api** module. This event will be 
+read by the **hoarder** module to begin to download *documents* from that new location. Also, the **watcher** module will 
+read that event to create a new *domain* associated to that source. Thus, the system flow is not unique and is not 
+directly implemented, instead parallel and emergent flows can appear according to particular actions from modules.       
+
+![event-bus-sample](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-sample900x700.png)
+
+We use ***Advanced Message Queuing Protocol*** ([AMQP](http://www.amqp.org)) as our messaging 
+standard to avoid any cross-platform problem and any dependency to the selected message broker. This protocol handles the 
+following elements: *exchange*, *queue* and *routing_key*. 
+
+The *producer* module sends a message to the ***event-bus-exchange*** element, instead of a ***queue***, along with a ***routing_key***. 
+That *exchange* is bound to *queues* through ***topic*** and ***group*** ***bindings*** for each module. 
+
+A ***topic binding*** is a directive indicating what messages should be routed from an *exchange* to a *queue*. 
+The ***group binding*** allow system delivers a message only to one consumer sharing the same *group* value, 
+getting a dynamic distribution of load between them. 
+
+Message consumers attach to a *queue* by these values and receive messages from the *queue* that is bound to an *exchange*.
+
+### Message
+
+The content of the message can be a string of characters or an array of bytes. 
+
+Depending of the type of event, i.e. the *routing key*, it will be one of them. The list of available messages is detailed [here](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages).
+
+
+### Routing Key
+
+Messages sent to event-bus can't have an arbitrary *routing_key*, it must be a list of words, delimited by dots. 
+
+Our ***routing_key*** consists of two mandatory words (one dots). 
+
+![event-bus-message](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-eventbus-message900x700.png)
+
+- ***resource***: type of entity,  i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*.
+- ***action***: operation executed on this resource, i.e. *new*, *deleted*, *open*, *close*, *observe* or *analyze*.
+(More details [here](https://github.com/epnoi/epnoi/wiki/ResourceStates))
+
+
+### Binding Key
+
+An *exchange* is bound to *queues* through *binding_keys* composed by a ***topic*** and a ***group*** ***key***.
+
+The ***topic binding*** *key* must be in the same form of the *routing_key*. Thus, a message sent with a particular *routing_key* will be delivered 
+to all the *queues* that are bound with a matching *binding_key*. 
+
+There are two important special cases for *binding_keys* words:  
+- \* : can substitute for exactly one word. (e.g. `*.new` listen for all the new resources without state)  
+- **\#**: can substitute for zero or more words. (e.g `document.#` listen for all the actions and states of the *document* resource)
+
+Considering only systems that offer persistence and replication as well as routing, delaying, and re-delivering implementing 
+AMQP protocol, the message broker selected is ***[RabbitMQ](http://www.rabbitmq.com)***.
+
+### Scenarios
+
+In order to understand the behaviour of the event-bus consider the following scenarios:  
+
+![event-bus-exchange](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-exchange900x700.png)
+
+#### Scenario 1: Different 'topic' and ' group'
+
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.deleted`
+- *group_B* = `modeler`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only the Consumer1 will receive the message. 
+ If the message has the *routing_key* equals to `document.deleted`, then only the Consumer2 will receive the message. 
  
-Each of these modules has specific responsibilities:  
-- **[api](https://github.com/epnoi/epnoi/wiki/ModuleApi)**: deploy a web interface to allow users to do operations on the system
-- **[hoarder](https://github.com/epnoi/epnoi/wiki/ModuleHoarder)**: download documents to be added to the system
-- **[harvester](https://github.com/epnoi/epnoi/wiki/ModuleHarvester)**: extract text and meta-information from them
-- **[learner](https://github.com/epnoi/epnoi/wiki/ModuleLearner)**: identify relevant terms and relations as well as create ontologies from the text
-- **[modeler](https://github.com/epnoi/epnoi/wiki/ModuleModeler)**: create internal models to represent and categorize them
-- **[comparator](https://github.com/epnoi/epnoi/wiki/ModuleComparator)**: measure the similarity between them according to the model created
-- **[watcher](https://github.com/epnoi/epnoi/wiki/ModuleWatcher)**: check that everything is correct
+The consumers here are listening for different messages.
+
+#### Scenario 2: Same 'topic', different 'group'
+
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.new`
+- *group_B* = `modeler`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, both consumers, Consumer1 and Consumer2, 
+will receive the same message. 
+
+Now the message has been ***duplicated*** to be read for the consumers. 
+
+#### Scenario 3: Different 'topic', same 'group'
+
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.delete`
+- *group_B* = `harvester`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only the Consumer1 will receive the message. When
+ the message has a *routing_key* equals to `document.delete` then the Consumer2 will receive it. 
  
-This content-based recommender system is updated with both gathered and submitted information handling the following 
-**resources**:
- 
-![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources900x700.png) 
- 
-
-Each of them has several [states](https://github.com/epnoi/epnoi/wiki/ResourceStates) and represents the following information:  
-- **[source](https://github.com/epnoi/epnoi/wiki/ResourceSource)**: a repository of documents 
-- **[domain](https://github.com/epnoi/epnoi/wiki/ResourceDomain)**: a logical grouping of documents
-- **[document](https://github.com/epnoi/epnoi/wiki/ResourceDocument)**: a logic entity that includes meta-information and content of a resource
-- **[item](https://github.com/epnoi/epnoi/wiki/ResourceItem)**: a textual content of a document
-- **[part](https://github.com/epnoi/epnoi/wiki/ResourcePart)**: a section of a item
-- **[topic](https://github.com/epnoi/epnoi/wiki/ResourceTopic)**: a sorted list of the most representative words of a text
-- **[relation](https://github.com/epnoi/epnoi/wiki/ResourceRelation)**: an associative or semantic link between two words
-- **[word](https://github.com/epnoi/epnoi/wiki/ResourceWord)**: a term, entity or any other textual unit that composes a text
+The consumers here are listening for different messages. The common *group* has no effect because the *topics* are different.
 
 
+#### Scenario 4: Same 'topic' and 'group'
 
+In this case, the *binding_keys* may be:
+- *topic_A* = `document.new`
+- *group_A* = `harvester`
+- *topic_B* = `document.new`
+- *group_B* = `harvester`
+
+Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only one of the consumers will receive the message. 
+
+By default, a *round-robin* approach is defined to dispatch this type of messages. 
