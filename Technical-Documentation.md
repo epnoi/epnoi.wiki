@@ -26,14 +26,16 @@ This content-based recommender system is updated with both gathered and submitte
  
 ![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources900x700.png) 
  
-- **[source](https://github.com/epnoi/epnoi/wiki/ResourceSource)**: repository of documents 
-- **[domain](https://github.com/epnoi/epnoi/wiki/ResourceDomain)**: logical grouping of documents
-- **[document](https://github.com/epnoi/epnoi/wiki/ResourceDocument)**: logic entity that includes meta-information and content of a resource
-- **[item](https://github.com/epnoi/epnoi/wiki/ResourceItem)**: textual content of a document
-- **[part](https://github.com/epnoi/epnoi/wiki/ResourcePart)**: section of a item
-- **[topic](https://github.com/epnoi/epnoi/wiki/ResourceTopic)**: sorted list of the most representative words of a text
-- **[relation](https://github.com/epnoi/epnoi/wiki/ResourceRelation)**: associative or semantic link between two words
-- **[word](https://github.com/epnoi/epnoi/wiki/ResourceWord)**: term, entity or any other textual unit that composes a text
+
+Each of them representing:  
+- **[source](https://github.com/epnoi/epnoi/wiki/ResourceSource)**: a repository of documents 
+- **[domain](https://github.com/epnoi/epnoi/wiki/ResourceDomain)**: a logical grouping of documents
+- **[document](https://github.com/epnoi/epnoi/wiki/ResourceDocument)**: a logic entity that includes meta-information and content of a resource
+- **[item](https://github.com/epnoi/epnoi/wiki/ResourceItem)**: a textual content of a document
+- **[part](https://github.com/epnoi/epnoi/wiki/ResourcePart)**: a section of a item
+- **[topic](https://github.com/epnoi/epnoi/wiki/ResourceTopic)**: a sorted list of the most representative words of a text
+- **[relation](https://github.com/epnoi/epnoi/wiki/ResourceRelation)**: an associative or semantic link between two words
+- **[word](https://github.com/epnoi/epnoi/wiki/ResourceWord)**: a term, entity or any other textual unit that composes a text
 
 
 
