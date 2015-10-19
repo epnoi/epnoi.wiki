@@ -28,4 +28,4 @@ So, for example, the message associated to the creation of a new *source*, i.e. 
 
 #### Special Cases
 
-
+At present, no special cases exist.
