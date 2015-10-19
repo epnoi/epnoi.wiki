@@ -19,6 +19,6 @@
 * [Modeling Algorithms](https://github.com/epnoi/epnoi/wiki/Modeling-Algorithms)
 * [Similarity Algorithms](https://github.com/epnoi/epnoi/wiki/Similarity-Algorithms)
 * [User Interface](https://github.com/epnoi/epnoi/wiki/Api)
-    * [4-Steps](https://github.com/epnoi/epnoi/wiki/api/Four-steps)
+    * [4-Steps](https://github.com/epnoi/epnoi/wiki/sample/Four-steps)
     * [Common Parameters](https://github.com/epnoi/epnoi/wiki/Api-Common-Parameters)
     * [Common Searches](https://github.com/epnoi/epnoi/wiki/Api-Common-Searches)
