@@ -1,8 +1,5 @@
-[*home*](https://github.com/epnoi/epnoi/wiki)->[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)  
-        
-*** 
 
-**epnoi** is a system composed by a loosely-coupled set of **modules** connected by 
+**epnoi** is a system composed by a loosely-coupled set of [modules](https://github.com/epnoi/epnoi/wiki/Modules) connected by 
 an [event bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) using standardized data protocols and formats.   
 
 ![architecture](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-system900x700.png)
@@ -12,7 +9,7 @@ into a set of stages connected by queues. When a new research content is publish
 upload a new document using the API, a new event is considered in the system to update or to create the relationships between this new 
 information and the existing one. 
  
-Each of these modules has specific responsibilities:  
+Each of these [modules](https://github.com/epnoi/epnoi/wiki/Modules) has specific responsibilities:  
 - **[api](https://github.com/epnoi/epnoi/wiki/Module-Api)**: deploy a web interface to allow users to do operations on the system
 - **[hoarder](https://github.com/epnoi/epnoi/wiki/Module-Hoarder)**: download documents to be added to the system
 - **[harvester](https://github.com/epnoi/epnoi/wiki/Module-Harvester)**: extract text and meta-information from them
