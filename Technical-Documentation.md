@@ -9,8 +9,17 @@ an [event bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) using standardized
 
 It follows a ***Staged Event-Driven Architecture*** ([SEDA](http://www.eecs.harvard.edu/~mdw/proj/seda/)) that decomposes the flow 
 into a set of stages connected by queues. When a new research content is published or modified from a remote source, or when someone 
-upload a document using the API, a new event is considered in the system to update or to create the relationships between this new 
-information and the existing one.  
+upload a new document using the API, a new event is considered in the system to update or to create the relationships between this new 
+information and the existing one. 
+ 
+Each of these modules has specific responsibilities:  
+- **api**: deploy a web interface to allow users to do operations on the system
+- **hoarder**: download documents to be added to the system
+- **harvester**: extract text and meta-information from them
+- **learner**: identify relevant terms and relations as well as create ontologies from the text
+- **modeler**: create internal models to represent and categorize them
+- **comparator**: measure the similarity between them according to the model created
+- **watcher**: check that everything is correct
  
 This content-based recommender system is updated with both gathered and submitted information handling the following 
 resources: [source](https://github.com/epnoi/epnoi/wiki/ResourceSource), [domain](https://github.com/epnoi/epnoi/wiki/ResourceDomain), 
