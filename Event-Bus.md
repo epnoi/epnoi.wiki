@@ -72,7 +72,8 @@ In this case, the *binding_keys* may be:
 
 Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only the Consumer1 will receive the message. 
  If the message has the *routing_key* equals to `document.deleted`, then only the Consumer2 will receive the message. 
- The consumers here are listening for different messages.
+ 
+The consumers here are listening for different messages.
 
 #### Scenario 2: Same 'topic', different 'group'
 
@@ -83,7 +84,9 @@ In this case, the *binding_keys* may be:
 - *group_B* = `modeler`
 
 Then, when the Producer sends a message with the *routing_key* equals to `document.new`, both consumers, Consumer1 and Consumer2, 
-will receive the same message. Now the message has been ***duplicated*** to be read for the consumers. 
+will receive the same message. 
+
+Now the message has been ***duplicated*** to be read for the consumers. 
 
 #### Scenario 3: Different 'topic', same 'group'
 
@@ -94,8 +97,9 @@ In this case, the *binding_keys* may be:
 - *group_B* = `harvester`
 
 Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only the Consumer1 will receive the message. When
- the message has a *routing_key* equals to `document.delete` then the Consumer2 will receive it. The consumers here are listening for 
- different messages. The common *group* has no effect because the *topics* are different.
+ the message has a *routing_key* equals to `document.delete` then the Consumer2 will receive it. 
+ 
+The consumers here are listening for different messages. The common *group* has no effect because the *topics* are different.
 
 
 #### Scenario 4: Same 'topic' and 'group'
@@ -107,4 +111,5 @@ In this case, the *binding_keys* may be:
 - *group_B* = `harvester`
 
 Then, when the Producer sends a message with the *routing_key* equals to `document.new`, only one of the consumers will receive the message. 
+
 By default, a *round-robin* approach is defined to dispatch this type of messages. 
