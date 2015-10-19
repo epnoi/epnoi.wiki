@@ -50,8 +50,8 @@ The ***topic binding*** *key* must be in the same form of the *routing_key*. Thu
 to all the *queues* that are bound with a matching *binding_key*. 
 
 There are two important special cases for *binding_keys* words:  
-- **\* ** : can substitute for exactly one word. (e.g. `*.new` listen for all new resources without state)  
-- **\# **: can substitute for zero or more words. (e.g `document.#` listen for all the actions and states of the *document* resource)
+- **\*** : can substitute for exactly one word. (e.g. `*.new` listen for all new resources without state)  
+- **\#**: can substitute for zero or more words. (e.g `document.#` listen for all the actions and states of the *document* resource)
 
 Considering only systems that offer persistence and replication as well as routing, delaying, and re-delivering implementing 
 AMQP protocol, the message broker selected is ***[RabbitMQ](http://www.rabbitmq.com)***.
