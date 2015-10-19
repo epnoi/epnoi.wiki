@@ -38,20 +38,20 @@ Depending of the type of event, i.e. the *routing key*, it will be one of them. 
 
 ### Routing Key
 
-Messages sent to a event bus can't have an arbitrary *routing_key* - it must be a list of words, delimited by dots. 
+Messages sent to event-bus can't have an arbitrary *routing_key*, it must be a list of words, delimited by dots. 
 
-Our ***routing_key*** consists of three words (two dots). The first two words are *mandatory* and the third one is *optional*. 
+Our ***routing_key*** consists of two mandatory words (one dots). 
 
 ![event-bus-message](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-eventbus-message900x700.png)
 
 - ***resource***: type of entity,  i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*.
-- ***action***: operation executed on this resource, i.e. *new*, *deleted* or *updated*.
-- ***status***: new state of the resource, i.e. *clear*, *opened*, *closed*, *modified*, *stable* or *set. (More details [here](https://github.com/epnoi/epnoi/wiki/ResourceStates))
+- ***action***: operation executed on this resource, i.e. *new*, *deleted*, *open*, *close*, *observe* or *analyze*.
+(More details [here](https://github.com/epnoi/epnoi/wiki/ResourceStates))
 
 
 ### Binding Key
 
-A *exchange* is bound to *queues* through *binding_keys* composed by a ***topic*** and a ***group*** ***key***.
+An *exchange* is bound to *queues* through *binding_keys* composed by a ***topic*** and a ***group*** ***key***.
 
 The ***topic binding*** *key* must be in the same form of the *routing_key*. Thus, a message sent with a particular *routing_key* will be delivered 
 to all the *queues* that are bound with a matching *binding_key*. 
