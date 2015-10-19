@@ -27,9 +27,9 @@ This content-based recommender system is updated with both gathered and submitte
 Each of them has several [states](https://github.com/epnoi/epnoi/wiki/Resource-States) and represents the following information:  
 - **[source](https://github.com/epnoi/epnoi/wiki/Resource-Source)**: a repository of documents 
 - **[domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain)**: a logical grouping of documents
-- **[document](https://github.com/epnoi/epnoi/wiki/Resource-Document)**: a logic entity that includes meta-information and content of a resource
+- **[document](https://github.com/epnoi/epnoi/wiki/Resource-Document)**: a logic entity that includes meta-information and textual content
 - **[item](https://github.com/epnoi/epnoi/wiki/Resource-Item)**: a textual content of a document
-- **[part](https://github.com/epnoi/epnoi/wiki/Resource-Part)**: a section of a item
+- **[part](https://github.com/epnoi/epnoi/wiki/Resource-Part)**: a section of text
 - **[topic](https://github.com/epnoi/epnoi/wiki/Resource-Topic)**: a sorted list of the most representative words of a text
 - **[relation](https://github.com/epnoi/epnoi/wiki/Resource-Relation)**: an associative or semantic link between two words
 - **[word](https://github.com/epnoi/epnoi/wiki/Resource-Word)**: a term, entity or any other textual unit that composes a text

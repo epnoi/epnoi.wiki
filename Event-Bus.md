@@ -1,8 +1,3 @@
-[*home*](https://github.com/epnoi/epnoi/wiki)->
-[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)->
-[*event-bus*](https://github.com/epnoi/epnoi/wiki/Event-Bus)
-        
-*** 
 
 Following a publisher/subscriber approach, all the modules in the system can publish and read **events** to notify and to be notified
 about the system state. 
@@ -29,28 +24,34 @@ getting a dynamic distribution of load between them.
 
 Message consumers attach to a *queue* by these values and receive messages from the *queue* that is bound to an *exchange*.
 
-### Message
+## Message
 
-The content of the message can be a string of characters or an array of bytes. 
+A message is composed by a *body* and a *routing_key*: 
 
-Depending of the type of event, i.e. the *routing key*, it will be one of them. The list of available messages is detailed [here](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages).
+![event-bus-message](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-eventbus-message900x700.png)
+
+### Body
+
+The content of the message can be either a string of characters or an array of bytes. Depending of the type of event, i.e. the *routing key*, it will be one of them. 
+
+The list of available messages is detailed [here](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages).
 
 
 ### Routing Key
 
 Messages sent to event-bus can't have an arbitrary *routing_key*, it must be a list of words, delimited by dots. 
 
-Our ***routing_key*** consists of two mandatory words (one dots). 
+Our ***routing_key*** consists of two mandatory words separated by one dot: 
 
-![event-bus-message](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-eventbus-message900x700.png)
+![epnoi-routing-key](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-routing-key900x700.png)
 
 - ***resource***: type of entity,  i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*.
 (More details [here](https://github.com/epnoi/epnoi/wiki/Resources))
 - ***action***: operation executed on this resource, i.e. *new*, *deleted*, *open*, *close*, *observe* or *analyze*.
-(More details [here](https://github.com/epnoi/epnoi/wiki/ResourceStates))
+(More details [here](https://github.com/epnoi/epnoi/wiki/Resource-Actions))
 
 
-### Binding Key
+## Binding Key
 
 An *exchange* is bound to *queues* through *binding_keys* composed by a ***topic*** and a ***group*** ***key***.
 
@@ -64,13 +65,13 @@ There are two important special cases for *binding_keys* words:
 Considering only systems that offer persistence and replication as well as routing, delaying, and re-delivering implementing 
 AMQP protocol, the message broker selected is ***[RabbitMQ](http://www.rabbitmq.com)***.
 
-### Scenarios
+## Scenarios
 
 In order to understand the behaviour of the event-bus consider the following scenarios:  
 
 ![event-bus-exchange](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-exchange900x700.png)
 
-#### Scenario 1: Different 'topic' and ' group'
+### Scenario 1: Different 'topic' and ' group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`
@@ -83,7 +84,7 @@ Then, when the Producer sends a message with the *routing_key* equals to `docume
  
 The consumers here are listening for different messages.
 
-#### Scenario 2: Same 'topic', different 'group'
+### Scenario 2: Same 'topic', different 'group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`
@@ -96,7 +97,7 @@ will receive the same message.
 
 Now the message has been ***duplicated*** to be read for the consumers. 
 
-#### Scenario 3: Different 'topic', same 'group'
+### Scenario 3: Different 'topic', same 'group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`
@@ -110,7 +111,7 @@ Then, when the Producer sends a message with the *routing_key* equals to `docume
 The consumers here are listening for different messages. The common *group* has no effect because the *topics* are different.
 
 
-#### Scenario 4: Same 'topic' and 'group'
+### Scenario 4: Same 'topic' and 'group'
 
 In this case, the *binding_keys* may be:
 - *topic_A* = `document.new`

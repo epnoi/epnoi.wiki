@@ -1,9 +1,3 @@
-[*home*](https://github.com/epnoi/epnoi/wiki)->
-[*technical-doc*](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)->
-[*event-bus*](https://github.com/epnoi/epnoi/wiki/Event-Bus)->
-[*message*](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages)
-        
-*** 
 
 Usually, the content of a message is a string of characters in a [JSON](http://www.json.org/) format. Others, it may be an array of bytes 
 to be serialized/deserialized in a specific way. Our [*event-bus*](https://github.com/epnoi/epnoi/wiki/Event-Bus) allows use both formats.
