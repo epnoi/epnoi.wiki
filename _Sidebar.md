@@ -3,6 +3,7 @@
 * [Technical Documentation](https://github.com/epnoi/epnoi/wiki/Technical-Documentation)
     * [Event Bus](https://github.com/epnoi/epnoi/wiki/Event-Bus)
         * [Message](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages)
+    * [Storage](https://github.com/epnoi/epnoi/wiki/Storage)  
     * [Resources](https://github.com/epnoi/epnoi/wiki/Resources)
         * [States](https://github.com/epnoi/epnoi/wiki/Resource-States)
         * [Actions](https://github.com/epnoi/epnoi/wiki/Resource-Actions)
