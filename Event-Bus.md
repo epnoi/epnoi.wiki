@@ -41,7 +41,7 @@ The list of available messages is detailed [here](https://github.com/epnoi/epnoi
 
 Messages sent to event-bus can't have an arbitrary *routing_key*, it must be a list of words, delimited by dots. 
 
-Our ***routing_key*** consists of two mandatory words separated by one dot: 
+Our ***routing_key*** consists of two words separated by one dot: 
 
 ![epnoi-routing-key](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-routing-key900x700.png)
 
