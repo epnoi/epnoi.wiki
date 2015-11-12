@@ -1,5 +1,6 @@
 This module is responsible for add new [documents](https://github.com/epnoi/epnoi/wiki/Resource-Document) to the system. Multiple threads are continuously looking for changes in a list of valid [sources](https://github.com/epnoi/epnoi/wiki/Resource-Source).  
 They can be remote web services publishing research content under the [OAI](http://www.openarchives.org/OAI/openarchivesprotocol.html) specification or following the Web Feed format (e.g *rss*, *atom*). Also, they can be journal websites such as [Elsevier](http://www.elsevier.com) , [Springer](http://www.springer.com/gp/) or even [Wikipedia](http://www.wikipedia.org). Moreover, anyone can publish manually content by using our [API](https://github.com/epnoi/epnoi/wiki/Api).  
+
 ![hoarder](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-hoarder.png)
 
 This module may work in *synchronous* or *asynchronous mode*:
@@ -15,4 +16,5 @@ At this stage,  the resource is not processed yet. Only an [event-message](https
 ## Master-Slave Mode
 When this module is deployed in a cluster, it must operate in a ***server-slave*** way because remote services should only be accessed once in time to avoid get duplicated resources. We need to create a system that is able to coordinate all the instances deployed in the environment, so we use  [Apache Zookeeper](http://zookeeper.apache.org) to get this functionality.  
 *"..A simple way of doing leader election with ZooKeeper is to use the SEQUENCE|EPHEMERAL flags when creating znodes that represent "proposals" of clients. The idea is to have a znode, say "/election", such that each znode creates a child znode "/election/guid-n_" with both flags SEQUENCE|EPHEMERAL. With the sequence flag, ZooKeeper automatically appends a sequence number that is greater than any one previously appended to a child of "/election". The process that created the znode with the smallest appended sequence number is the leader. .."* [[zookeeper recipes](http://zookeeper.apache.org/doc/trunk/recipes.html#sc_leaderElection)]  
+
 ![epnoi-cluster](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-hoarder-cluster.png)
