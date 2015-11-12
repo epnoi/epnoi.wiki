@@ -22,7 +22,7 @@ When this module is deployed in a cluster, it must operate in a ***server-slave*
 
 ## Use-Case
 
-An **user** wants to add to the system all the documents published by the UPM Digital Repository during the year 2014. So, he/she creates a new [source](https://github.com/epnoi/epnoi/wiki/Api-Sources-Post) using the **api** associated to the url:  `http://oa.upm.es/perl/oai2?in=2014`.
+An **user** wants to analyze all the documents published by the UPM Digital Repository during the year 2014. So, he/she creates a new [source](https://github.com/epnoi/epnoi/wiki/Api-Sources-Post) using the **api** with the url:  `http://oa.upm.es/perl/oai2?in=2014`.
 
 The **api** module will create a [source](https://github.com/epnoi/epnoi/wiki/Resource-Source) with that url and the time filter. After that, it will store it in the internal storage and will publish a new event in the channel: `source.new` with the uri: `sources/oa.upm.es`.
 
