@@ -4,7 +4,7 @@ Some of them, usually those related to ***read*** details about resources, are o
 
 ![api-read](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-api-read.png)
 
-Other operations, mainly those related to ***work*** in a resource, also imply to publish a new [event-message](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages) in the [event-bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) with the *uri* of the resource and the *routing-key* associated to the operation. For this reason, this type of requests can not be answered using the HTTP 200. Instead, the system will answer with a 202 HTTP indicating that the instruction was accepted and the resource was marked for that operation.
+Other operations, mainly those related to ***modify*** the status of a resource, also imply to publish a new [event-message](https://github.com/epnoi/epnoi/wiki/Event-Bus-Messages) in the [event-bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) with the *uri* of the resource and the *routing-key* associated to the operation. For this reason, this type of requests can not be answered using the HTTP 200. Instead, the system will answer with a 202 HTTP indicating that the instruction was accepted and the resource was marked for that operation.
 
 ![api-modify](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-api-modify.png)
 
