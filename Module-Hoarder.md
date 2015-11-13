@@ -22,12 +22,22 @@ When this module is deployed in a cluster, it must operate in a ***server-slave*
 
 ## Use-Case
 
-An **user** wants to analyze all the documents published by the UPM Digital Repository during the year 2014. So, he/she creates a new [source](https://github.com/epnoi/epnoi/wiki/Api-Sources-Post) using our **api** with the following url:  `http://oa.upm.es/perl/oai2?in=2014`.
+Following the use-case started in the [api](https://github.com/epnoi/epnoi/wiki/Module-Api) module, an event will be received by the **hoarder** module and then it will read the source from the internal storage, and will compose a valid OAI-PMH request for getting the list of resources in that specific time interval.
 
-The **api** module will create a new [source](https://github.com/epnoi/epnoi/wiki/Resource-Source) with that url and the time filter. After that, it will store it in the internal storage and will publish a new event in the channel: `source.new` with the uri: `sources/oa.upm.es`.
+For each OAI record received, e.g. `oai:oa.upm.es:17`, it will create a new [document](https://github.com/epnoi/epnoi/wiki/Resource-Document) with the received meta-information and will store it in the internal storage. After that, a new event will be published in the channel: `document.new` with the uri: `documents/oa-upm-17`.
 
-This event will be received by the **hoarder** module that will check the source has not been downloaded before, and will compose a valid OAI-PMH request for getting the list of resources in that specific time interval. For each OAI record received, e.g. `oai:oa.upm.es:17`, it will create a new [document](https://github.com/epnoi/epnoi/wiki/Resource-Document) with the received meta-information and will store it in the internal storage. After that, a new event will be published in the channel: `document.new` with its uri: `documents/oa-upm-17`.
+The OAI record may contains related files. For each related file, the **hoarder** module will try to download it, e.g. `http://oa.upm.es/17/1/eciencia_upm.pdf`, and will create a new [item](https://github.com/epnoi/epnoi/wiki/Resource-Item) associated to that [document](https://github.com/epnoi/epnoi/wiki/Resource-Document) that includes the local file path where it was downloaded as its *url*.
 
-The OAI record may contains related files. For each related files, the **hoarder** module will try to download it, e.g. `http://oa.upm.es/17/1/eciencia_upm.pdf`, and will create a new [item](https://github.com/epnoi/epnoi/wiki/Resource-Item) with it associated to that [document](https://github.com/epnoi/epnoi/wiki/Resource-Document), indicating as url the local file path where it was downloaded. Finally, the module will store the [item](https://github.com/epnoi/epnoi/wiki/Resource-Item) in the internal storage and will publish an event in the channel: `item.new` with the uri: `items/17-eciencia`.
+Finally, for each [item](https://github.com/epnoi/epnoi/wiki/Resource-Item), the module will store it in the internal storage and will publish an event in the channel: `item.new` with the associated uri, .e.g. `items/17-eciencia`.
 
 ![hoarder-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-hoarder-use-case.png)
+
+## Event-Bus
+
+### Listen for
+- **source.{new|opened|deleted}**
+
+### Publish to
+- **source.{closed}**
+- **document.{new|opened}**
+- **item.{new}**

@@ -20,4 +20,21 @@ So, he/she creates a new [source](https://github.com/epnoi/epnoi/wiki/Api-Source
 
 The **api** module will create a new [source](https://github.com/epnoi/epnoi/wiki/Resource-Source) with that url and the time filter. After that, it will store it in the internal storage and will publish a new event in the channel: `source.new` with the uri: `sources/oa.upm.es`.
 
+Also, it will create a new [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain) associated to this source. It will be stored in the internal storage and will published in the channel: `domain.new` with the uri: `domains/oa.upm.es`.
+
 ![api-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-api-use-case.png)
+
+## Event-Bus
+
+### Listen for
+- **domain.{analyzed}**
+
+### Publish to
+- **source.{new|opened|closed|marked|analyzed}**
+- **domain.{new|opened|closed|marked|analyzed}**
+- **document.{new|opened|closed|marked|analyzed}**
+- **item.{new|opened|closed|marked|analyzed}**
+- **part.{new|opened|closed|marked|analyzed}**
+- **relation.{new|opened|closed|marked|analyzed}**
+- **word.{new|opened|closed|marked|analyzed}**
+- **topic.{new|opened|closed|marked|analyzed}**

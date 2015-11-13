@@ -43,10 +43,8 @@ Messages sent to event-bus can't have an arbitrary *routing_key*, it must be a l
 
 Our ***routing_key*** consists of two words separated by one dot: **resource.state**
 
-- ***resource***: type of entity,  i.e. *source*, *domain*, *document*, *item*, *part*, *relation* or *word*.
-(More details [here](https://github.com/epnoi/epnoi/wiki/Resources))
-- ***state***: current state of this resource, i.e. *new*, *opened*, *closed*, *observed* or *analyzed*.
-(More details [here](https://github.com/epnoi/epnoi/wiki/Resource-States))
+- ***resource***: type of entity (More details [here](https://github.com/epnoi/epnoi/wiki/Resources))
+- ***state***: current state of this resource (More details [here](https://github.com/epnoi/epnoi/wiki/Resource-States))
 
 
 ## Binding Key
