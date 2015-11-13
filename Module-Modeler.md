@@ -2,6 +2,8 @@ This module creates models using the [documents](https://github.com/epnoi/epnoi/
 
 All the models are built **per domain**, but they can work in five different **levels of representation**: *domain*, *document*, *item*, *part* and *word*. So, a *domain* could be represented, for example, by a topic model as a set of *topics*. i.e. ranked list of words. A *document*, in the same domain, could be represented by the same *topic model* as a vector of probabilities to belong to these *topics*, or by other *topic model* as a set of *topics* or even by a *distributed representational model* as a set of related *terms*. The idea here is to create enough representative models able to emphasize the main aspects of the resource.
 
+![modeler](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-modeler.png)
+
 In the current version of the system, this module will build two types of models:
 - A **topic model**, using the Latent Dirichlet Allocation (LDA) method, for each **domain**. So, a *domain* will be represented by a set of topics, i.e. ranked list of words, and the *documents* from that domain will be represented by a vector of probabilities to belong to these topics.
 - A **distributed representational model**, using the Word2Vec (W2V) method, for each **word** in every **domain**.
@@ -16,7 +18,7 @@ When all the documents and items of a closed domain are closed too, will modify 
 
 Finally, a new event-message will be published in the channel: `domain.analyzed` when all the models have been built.
 
-![api-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-modeler-use-case.png)
+![modeler-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-modeler-use-case.png)
 
 ## Event-Bus
 
@@ -29,5 +31,4 @@ These are the routing-keys that this module is listening for or publishing to:
 
 ### Publish to
 - `domain.{marked|analyzed}`
-- `document.{open}`
 - `model.{new}`
