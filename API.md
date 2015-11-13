@@ -9,7 +9,7 @@ Some details about resources and operations are presented below. However, if you
 
 ## Resources
 
-![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources900x700.png)  
+![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources.png)  
 
 ## Endpoints
 
