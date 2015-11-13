@@ -1,15 +1,33 @@
-This module is responsible to persist the [SIM](https://github.com/fitash/epnoi/wiki/Information-Message-Structure) in some different formats. It is composed by light parallel workers specialized by the type of repository handled. 
-![persistence](https://dl.dropboxusercontent.com/u/299257/epnoi/images/persistence.png)
-Exist four repositories, one for each data model used: *Rdf*, *Text*, *Graph* and *Object*.
+This module creates models using the [documents](https://github.com/epnoi/epnoi/wiki/Resource-Domain) of a [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain).
 
-### RDF Store
-[4Store](http://4store.org) is the database storage and query engine used in this system to holds RDF data. It is a scalable, secure, fast and efficient RDF store.
+All the models are built **per domain**, but they can work in five different **levels of representation**: *domain*, *document*, *item*, *part* and *word*. So, a *domain* could be represented, for example, by a topic model as a set of *topics*. i.e. ranked list of words. A *document*, in the same domain, could be represented by the same *topic model* as a vector of probabilities to belong to these *topics*, or by other *topic model* as a set of *topics* or even by a *distributed representational model* as a set of related *terms*. The idea here is to create enough representative models able to emphasize the main aspects of the resource.
 
-### Text Store
-We use [Apache SOLR](http://lucene.apache.org/solr/) to store textual documents such as *pdf*, *txt* or even *Word*. It provides distributed search and index replication.
+In the current version of the system, this module will build two types of models:
+- A **topic model**, using the Latent Dirichlet Allocation (LDA) method, for each **domain**. So, a *domain* will be represented by a set of topics, i.e. ranked list of words, and the *documents* from that domain will be represented by a vector of probabilities to belong to these topics.
+- A **distributed representational model**, using the Word2Vec (W2V) method, for each **word** in every **domain**.
 
-### Graph Store
-[Neo4j](http://neo4j.com/) is the graph database used in this system. All data stored here is in form of either an edge, a node or an attribute. 
+Continuous works in this area will include new models to this module.
 
-### Object Store
-[SIMs](https://github.com/fitash/epnoi/wiki/Structured-Information-Message) are stored in this repository. Thinking in handle large amounts of data across many servers, providing high availability with no single point of failure, we decided to use [Apache Cassandra](http://cassandra.apache.org/).  
+## Use-Case
+
+Once an event-message has been received from the event-bus in the channel `domain.close`, this module will check that all the *documents* (and *items*) inside it are closed too. If any of them was open, then it will temporarily listen for event-messages related to that type of resource, i.e. `document.close` and/or `item.close`, to be notified when all the elements in a domain are closed.
+
+When all the documents and items of a closed domain are closed too, will modify the domain to set the marked state and will start to build new models for that domain. For each new model built, an event-message will be published in the channel: `model.new` with the uri of the model (e.g. `models/d1-lda`).
+
+Finally, a new event-message will be published in the channel: `domain.analyzed` when all the models have been built.
+
+![api-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-modeler-use-case.png)
+
+## Event-Bus
+
+These are the routing-keys that this module is listening for or publishing to:
+
+### Listen for
+- `domain.{closed}`
+- `document.{closed}` *(temporarily when a domain is closed)*
+- `item.{closed}` *(temporarily when a domain and a document are closed)*
+
+### Publish to
+- `domain.{marked|analyzed}`
+- `document.{open}`
+- `model.{new}`

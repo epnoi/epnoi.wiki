@@ -40,3 +40,4 @@ These are the routing-keys that this module is listening for or publishing to:
 - `relation.{\*}`
 - `word.{\*}`
 - `topic.{\*}`
+- `model.{\*}`
