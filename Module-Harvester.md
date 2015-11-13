@@ -22,9 +22,9 @@ At this point, more extra information could be added to the [items](https://gith
 ## Event-Bus
 
 ### Listen for
-- **item.{new}**
+- `item.{new}`
 
 ### Publish to
-- **item.{closed}**
-- **part.{new}**
-- **word.{new|closed}**
+- `item.{closed}`
+- `part.{new}`
+- `word.{new|closed}`

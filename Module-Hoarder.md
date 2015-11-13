@@ -34,10 +34,12 @@ Finally, for each [item](https://github.com/epnoi/epnoi/wiki/Resource-Item), the
 
 ## Event-Bus
 
+These are the routing-keys that this module is listening for or is publishing to:
+
 ### Listen for
-- **source.{new|opened|deleted}**
+- source.{new|opened|deleted}
 
 ### Publish to
-- **source.{closed}**
-- **document.{new|opened}**
-- **item.{new}**
+- source.{closed}
+- document.{new|opened}
+- item.{new}

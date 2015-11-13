@@ -26,15 +26,17 @@ Also, it will create a new [domain](https://github.com/epnoi/epnoi/wiki/Resource
 
 ## Event-Bus
 
+These are the routing-keys that this module is listening for or is publishing to:
+
 ### Listen for
-- **domain.{analyzed}**
+- domain.{analyzed}
 
 ### Publish to
-- **source.{new|opened|closed|marked|analyzed}**
-- **domain.{new|opened|closed|marked|analyzed}**
-- **document.{new|opened|closed|marked|analyzed}**
-- **item.{new|opened|closed|marked|analyzed}**
-- **part.{new|opened|closed|marked|analyzed}**
-- **relation.{new|opened|closed|marked|analyzed}**
-- **word.{new|opened|closed|marked|analyzed}**
-- **topic.{new|opened|closed|marked|analyzed}**
+- source.{\*}
+- domain.{\*}
+- document.{\*}
+- item.{\*}
+- part.{\*}
+- relation.{\*}
+- word.{\*}
+- topic.{\*}
