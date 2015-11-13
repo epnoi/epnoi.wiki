@@ -21,6 +21,8 @@ At this point, more extra information could be added to the [items](https://gith
 
 ## Event-Bus
 
+These are the routing-keys that this module is listening for or publishing to:
+
 ### Listen for
 - `item.{new}`
 

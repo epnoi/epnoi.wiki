@@ -26,7 +26,7 @@ Also, it will create a new [domain](https://github.com/epnoi/epnoi/wiki/Resource
 
 ## Event-Bus
 
-These are the routing-keys that this module is listening for or is publishing to:
+These are the routing-keys that this module is listening for or publishing to:
 
 ### Listen for
 - `domain.{analyzed}`
