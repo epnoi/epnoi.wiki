@@ -15,7 +15,7 @@ Following with the use-case from the [hoarder](https://github.com/epnoi/epnoi/wi
 
 Then, the module will parse the text using the internal NLP service to identify the list of [words](https://github.com/epnoi/epnoi/wiki/Resource-Word) and logical [parts](https://github.com/epnoi/epnoi/wiki/Resource-Part) included in it. For each one of them, it will be stored in the internal storage and will be published to the appropriate channel: `part.<action>` or `word.<action>`.
 
-At this point, more extra information could be added to the [items](https://github.com/epnoi/epnoi/wiki/Resource-Item), or even to the [document](https://github.com/epnoi/epnoi/wiki/Resource-Document), depending on the external semantic resources used such as [WordNet](https://wordnet.princeton.edu/), [Wikidata](https://www.wikidata.org/wiki/Wikidata) and son.
+At this point, more extra information could be added to the [items](https://github.com/epnoi/epnoi/wiki/Resource-Item), or even to the [document](https://github.com/epnoi/epnoi/wiki/Resource-Document), depending on the external semantic resources used such as [WordNet](https://wordnet.princeton.edu/), [Wikidata](https://www.wikidata.org/wiki/Wikidata) and so on.
 
 ![harvester-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-harvester-use-case.png)
 
