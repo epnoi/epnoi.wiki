@@ -29,14 +29,14 @@ Also, it will create a new [domain](https://github.com/epnoi/epnoi/wiki/Resource
 These are the routing-keys that this module is listening for or is publishing to:
 
 ### Listen for
-- domain.{analyzed}
+- `domain.{analyzed}`
 
 ### Publish to
-- source.{\*}
-- domain.{\*}
-- document.{\*}
-- item.{\*}
-- part.{\*}
-- relation.{\*}
-- word.{\*}
-- topic.{\*}
+- `source.{\*}`
+- `domain.{\*}`
+- `document.{\*}`
+- `item.{\*}`
+- `part.{\*}`
+- `relation.{\*}`
+- `word.{\*}`
+- `topic.{\*}`
