@@ -2,7 +2,7 @@ This module extracts [terms](https://github.com/epnoi/epnoi/wiki/Resource-Word) 
 
 ![learner](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-learner.png)
 
-It uses the [Natural Language Processing (NLP)](https://github.com/epnoi/epnoi/wiki/Service-NLP) service to perform any other extra annotation tasks not previously executed by the [harvester](https://github.com/epnoi/epnoi/wiki/Module-Harvester) module, e.g *dependency tagging*, and the [Knowledge-Base](https://github.com/epnoi/epnoi/wiki/Service-Knowledge-Base) service, which was previously trained using a large domain‐independent corpus of text and one or more knowledge bases.
+It uses the [Natural Language Processing (NLP)](https://github.com/epnoi/epnoi/wiki/Service-NLP) service to perform extra annotation tasks, not previously executed by the [harvester](https://github.com/epnoi/epnoi/wiki/Module-Harvester) module, e.g *dependency tagging*, and the [Knowledge-Base](https://github.com/epnoi/epnoi/wiki/Service-Knowledge-Base) service, which was previously trained using a large domain‐independent corpus of text and one or more knowledge bases.
 
 
 ## Routing-keys
