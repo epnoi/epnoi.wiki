@@ -42,6 +42,7 @@ Currently, our system supports the following *sources*:
 #### Remote file systems:
 - *CIFS/SMB*: `smb://foo@myserver.example.com/sharename`
 - *FTP/FTPS*: `ftp://[username@]hostname[:port]/directoryname[?options]`
+- *Dropbox*: `https://www.dropbox.com/developers`
 - *Websites*: `http://papers.nips.cc/`
 
 #### Digital publishers:
