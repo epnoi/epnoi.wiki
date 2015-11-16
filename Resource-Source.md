@@ -15,10 +15,22 @@ http://www.worldsciencepublisher.org/journals/index.php/AASS/oai?from=2012-01-01
 
 ## Dynamic Sources
 A **dynamic source** is a repository that may will have new documents in the future. This type of resources will be continuously polled by the [hoarder](https://github.com/epnoi/epnoi/wiki/Module-Hoarder) module. Some examples:
-- A *digital repository*: e.g. `http://oa.upm.es/perl/oai2`
-- A *RSS feeder*: e.g. `http://rss.slashdot.org/Slashdot/slashdot`
-- A *directory*: `//192.168.5.125/Public`
-- A *web page*: `https://en.wikipedia.org/wiki/Artificial_intelligence`
+- A *digital repository*:
+```
+http://oa.upm.es/perl/oai2
+```
+- A *RSS feeder*:
+```
+http://rss.slashdot.org/Slashdot/slashdot
+```
+- A *directory*:
+```
+//192.168.5.125/Public
+```
+- A *web page*:
+```
+https://en.wikipedia.org/wiki/Artificial_intelligence
+```
 
 ## Supported Sources
 Currently, our system supports the following *sources*:
@@ -27,11 +39,12 @@ Currently, our system supports the following *sources*:
 
 ## Future Integrations
 
-### Remote file systems:
-- **CIFS/SMB**: `smb://foo@myserver.example.com/sharename`
-- **FTP/FTPS**: `ftp://[username@]hostname[:port]/directoryname[?options]`
-- **Websites**: e.g. `http://papers.nips.cc/`
+#### Remote file systems:
+- *CIFS/SMB*: `smb://foo@myserver.example.com/sharename`
+- *FTP/FTPS*: `ftp://[username@]hostname[:port]/directoryname[?options]`
+- *Websites*: `http://papers.nips.cc/`
 
-### Digital publishers:
-- **Elsevier**: `http://dev.elsevier.com/`
-- **Figshare**: `http://api.figshare.com/docs/intro.html`
+#### Digital publishers:
+- *Elsevier*: `http://dev.elsevier.com/`
+- *Figshare*: `http://api.figshare.com/docs/intro.html`
+- *arXiv*: `http://arxiv.org/help/api/index`
