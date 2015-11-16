@@ -1,4 +1,4 @@
-An **item** is textual resource inside a [document](https://github.com/epnoi/epnoi/wiki/Resource-Document).
+An **item** is a textual resource inside a [document](https://github.com/epnoi/epnoi/wiki/Resource-Document).
 
 ![item](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-item.png)
 
