@@ -1,4 +1,4 @@
-This module extracts [terms](https://github.com/epnoi/epnoi/wiki/Resource-Word) and [relations](https://github.com/epnoi/epnoi/wiki/Resource-Relation) ( i.e. *hypernym*, *mereology* and *domain* relations) from the [documents](https://github.com/epnoi/epnoi/wiki/Resource-Documents) of a [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain) to create a lexicalized ontology for that domain.
+This module extracts [terms](https://github.com/epnoi/epnoi/wiki/Resource-Word) and [relations](https://github.com/epnoi/epnoi/wiki/Resource-Relation) ( i.e. *hypernym*, *mereology* and *domain* relations) from the [documents](https://github.com/epnoi/epnoi/wiki/Resource-Documents) to create a lexicalized ontology for that  [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain).
 
 ![learner](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-learner.png)
 
