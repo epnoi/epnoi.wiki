@@ -13,4 +13,4 @@ A word **is contained** in one or more [parts](https://github.com/epnoi/epnoi/wi
 ## Examples
 - Universidad_Politécnica_de_Madrid
 - Madrid
-- Universidad
+- University
