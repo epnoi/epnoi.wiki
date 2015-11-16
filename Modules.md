@@ -8,7 +8,5 @@ Actually, **epnoi** is composed by the following modules :
 - **[learner](https://github.com/epnoi/epnoi/wiki/Module-Learner)**: identify relevant terms and relations as well as create ontologies from the text
 - **[modeler](https://github.com/epnoi/epnoi/wiki/Module-Modeler)**: create internal models to represent and categorize them
 - **[comparator](https://github.com/epnoi/epnoi/wiki/Module-Comparator)**: measure the similarity between them according to the model created
-- **[watcher](https://github.com/epnoi/epnoi/wiki/Module-Watcher)**: check that everything is correct
-
 
 Each of them has a different purpose and works on parallel with the rest.
