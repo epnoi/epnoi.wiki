@@ -8,6 +8,18 @@ Once a new [event-message](https://github.com/epnoi/epnoi/wiki/Event-Bus-Message
 
 All the [words](https://github.com/epnoi/epnoi/wiki/Resource-Word) and [parts](https://github.com/epnoi/epnoi/wiki/Resource-Part) will be stored in the common internal storage and published to the [event-bus](https://github.com/epnoi/epnoi/wiki/Event-Bus). The ***routing key*** must include the type of the processed resource (i.e. *item*, *part* or *word* ) and its current [state](https://github.com/epnoi/epnoi/wiki/Resource-States) ( i.e *new*, *opened* or *closed*).
 
+## Routing-keys
+
+These are the routing-keys from the [event-bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) that this module is listening for or publishing to:
+
+### Listen for
+- `item.{new}`
+
+### Publish to
+- `item.{closed}`
+- `part.{new}`
+- `word.{new|closed}`
+
 
 ## Use-Case
 
@@ -18,15 +30,3 @@ Then, the module will parse the text using the internal NLP service to identify 
 At this point, more extra information could be added to the [items](https://github.com/epnoi/epnoi/wiki/Resource-Item), or even to the [document](https://github.com/epnoi/epnoi/wiki/Resource-Document), depending on the external semantic resources used such as [WordNet](https://wordnet.princeton.edu/), [Wikidata](https://www.wikidata.org/wiki/Wikidata) and so on.
 
 ![harvester-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-harvester-use-case.png)
-
-## Event-Bus
-
-These are the routing-keys that this module is listening for or publishing to:
-
-### Listen for
-- `item.{new}`
-
-### Publish to
-- `item.{closed}`
-- `part.{new}`
-- `word.{new|closed}`

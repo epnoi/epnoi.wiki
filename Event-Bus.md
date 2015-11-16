@@ -3,11 +3,8 @@ Following a publisher/subscriber approach, all the modules in the system can pub
 about the system state.
 
 ![event-bus](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus.png)
-
-For example, when a new ***source*** is added, a new event is published by the **api** module. This event will be
-read by the **hoarder** module to begin to download *documents* from that new location. Also, the **watcher** module will
-read that event to create a new *domain* associated to that source. Thus, the system flow is not unique and is not
-directly implemented, instead parallel and emergent flows can appear according to particular actions from modules.       
+  
+For example, when a domain is ***closed***, i.e. a new event-message is published by the **api** module to the channel: `domain.closed`, the **learner** module will begin to analyze all the textual resources in that domain to create a topology of terms from them and also,  the **modeler** module, will begin to build *models* for each representational level, i.e. document, item, part and word. Therefore, the system flow is not unique and is not directly implemented, instead parallel and emergent flows can appear according to particular actions from modules.       
 
 ![event-bus-sample](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-bus-sample.png)
 

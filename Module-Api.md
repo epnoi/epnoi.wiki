@@ -12,21 +12,9 @@ For this reason, this type of requests can not be answered using the HTTP 200 co
 
 More details about the functionality of this module, from the user point of view, [here](https://github.com/epnoi/epnoi/wiki/Api)
 
-## Use-Case
+## Routing-keys
 
-Let start a simple example of use of this module. Imagine an **user** wants to analyze all the documents published by the UPM Digital Repository during the year 2014.
-
-So, he/she creates a new [source](https://github.com/epnoi/epnoi/wiki/Api-Sources-Post) doing a POST request on the `/sources/` uri and attaching a valid json with the following url:  `http://oa.upm.es/perl/oai2?in=2014`.
-
-The **api** module will create a new [source](https://github.com/epnoi/epnoi/wiki/Resource-Source) with that url and the time filter. After that, it will store it in the internal storage and will publish a new event in the channel: `source.new` with the uri: `sources/oa.upm.es`.
-
-Also, it will create a new [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain) associated to this source. It will be stored in the internal storage and will published in the channel: `domain.new` with the uri: `domains/oa.upm.es`.
-
-![api-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-api-use-case.png)
-
-## Event-Bus
-
-These are the routing-keys that this module is listening for or publishing to:
+These are the routing-keys from the [event-bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) that this module is listening for or publishing to:
 
 ### Listen for
 - `domain.{analyzed}`
@@ -41,3 +29,15 @@ These are the routing-keys that this module is listening for or publishing to:
 - `word.{\*}`
 - `topic.{\*}`
 - `model.{\*}`
+
+## Use-Case
+
+Let us start a simple example of use of this module. Imagine an **user** wants to analyze all the documents published by the UPM Digital Repository during the year 2014.
+
+So, he/she creates a new [source](https://github.com/epnoi/epnoi/wiki/Api-Sources-Post) doing a POST request on the `/sources/` uri and attaching a valid json with the following url:  `http://oa.upm.es/perl/oai2?in=2014`.
+
+The **api** module will create a new [source](https://github.com/epnoi/epnoi/wiki/Resource-Source) with that url and the time filter. After that, it will store it in the internal storage and will publish a new event in the channel: `source.new` with the uri: `sources/oa.upm.es`.
+
+Also, it will create a new [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain) associated to this source. It will be stored in the internal storage and will published in the channel: `domain.new` with the uri: `domains/oa.upm.es`.
+
+![api-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-api-use-case.png)

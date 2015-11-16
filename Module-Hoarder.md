@@ -20,6 +20,19 @@ When this module is deployed in a cluster, it must operate in a ***server-slave*
 
 ![hoarder-cluster](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-hoarder-cluster.png)
 
+## Routing-keys
+
+These are the routing-keys from the [event-bus](https://github.com/epnoi/epnoi/wiki/Event-Bus) that this module is listening for or publishing to:
+
+### Listen for
+- `source.{new|opened|deleted}`
+
+### Publish to
+- `source.{closed}`
+- `document.{new|opened}`
+- `item.{new}`
+
+
 ## Use-Case
 
 Following the use-case started in the [api](https://github.com/epnoi/epnoi/wiki/Module-Api) module, an event will be received by the **hoarder** module and then it will read the source from the internal storage, and will compose a valid OAI-PMH request for getting the list of resources in that specific time interval.
@@ -31,15 +44,3 @@ The OAI record may contains related files. For each related file, the **hoarder*
 Finally, for each [item](https://github.com/epnoi/epnoi/wiki/Resource-Item), the module will store it in the internal storage and will publish an event in the channel: `item.new` with the associated uri, .e.g. `items/17-eciencia`.
 
 ![hoarder-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-hoarder-use-case.png)
-
-## Event-Bus
-
-These are the routing-keys that this module is listening for or publishing to:
-
-### Listen for
-- `source.{new|opened|deleted}`
-
-### Publish to
-- `source.{closed}`
-- `document.{new|opened}`
-- `item.{new}`
