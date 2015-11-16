@@ -1,4 +1,4 @@
-A **word** is a *term*, or an *entity* (i.e. person, organization or place) or any other meaningful unit contained in a text.
+A **word** is a *term*, or an *entity* (i.e. person, organization or place) or any other meaningful unit contained in a [part](https://github.com/epnoi/epnoi/wiki/Resource-Part), of text.
 
 It could include linguistic annotations such as lemma, stem and/or part-of-speech (POS).
 
