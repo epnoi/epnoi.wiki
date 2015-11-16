@@ -1,5 +1,17 @@
-### DRAFT
-The structure of a document extracted from a source, as *[Research Object Bundle](https://researchobject.github.io/specifications/bundle/#manifest)*, is given by the following members:
+A **document** is a set of [items](https://github.com/epnoi/epnoi/wiki/Resource-Item) grouped by the same meta-information.
+
+![document](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-document.png)
+
+## Range
+A document **contains** zero or more [items](https://github.com/epnoi/epnoi/wiki/Resource-Document).
+
+## Domain
+A document **is contained** in one or more [domains](https://github.com/epnoi/epnoi/wiki/Resource-Domain).
+
+A document **is only contained** in one [source](https://github.com/epnoi/epnoi/wiki/Resource-Source).
+
+## Meta-Information
+The meta-information of a document may has (*extracted from [Research Object Bundle](https://researchobject.github.io/specifications/bundle/#manifest)*):
 * **id**: universally unique message identifier ([UUID](http://www.ietf.org/rfc/rfc4122.txt)) of the resource. It is mandatory.
 * **createdOn**: The time the resource representation was created (e.g. when it was saved from an application). Should be present, in which case it must be a `xsd:dateTime` formatted timestamp (ISO 8601), and should include the time zone.
 * **createdBy**: The creator of the resource representation (e.g. who saved it from an application). The creator is an agent, e.g. a person, organization or software. This may be different from the agent who conceptually formed the resource (e.g. wrote the document), which should be indicated with authoredBy. The creator should be an object with the following members:
@@ -17,7 +29,3 @@ The structure of a document extracted from a source, as *[Research Object Bundle
     * **about**: The identifier for the annotated resource. It must be present. This is considered the target of the annotation, the resource the annotation content is "somewhat about". The "about" identifier should be one of these types:
         * The research resource itself, which must match the value of its **id**.
         * Another annotation, which must match the uri as listed under annotations.
-* **code**: a number (4 digits) that identifies the current operation.
-* **status**: a number (4 digits) that identifies the status of the operation.
-* **frequency vector**: set of terms where each term is associated with its frequency. It represents the content description of the resource.
-* **probability density vector**: set of probability distributions associated with the term vector. It represents the structural properties of a document.

@@ -3,8 +3,10 @@ A **source** is a repository of one or more [documents](https://github.com/epnoi
 - **static source**: repository that will no change along the time. So, once it is processed, never new information will be available from it again.  
 - **dynamic source**: repository that may will have new documents in the future. This type of resources will be continuously polled by the [hoarder](https://github.com/epnoi/epnoi/wiki/Module-Hoarder) module.
 
+![source](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-source.png)
+
 ## Range
-A source **contains** documents.
+A source **contains** zero or ore [documents](https://github.com/epnoi/epnoi/wiki/Resource-Document).
 
 ## Domain
 *it makes no sense*
