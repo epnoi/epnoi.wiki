@@ -8,7 +8,7 @@ A part **contains** one or more [words](https://github.com/epnoi/epnoi/wiki/Reso
 A part **contains** zero or more [relations](https://github.com/epnoi/epnoi/wiki/Resource-Relation).
 
 ## Domain
-A part **is contained** in one [item](https://github.com/epnoi/epnoi/wiki/Resource-Item).
+A part **is only contained** in one [item](https://github.com/epnoi/epnoi/wiki/Resource-Item).
 
 ## Examples
 - The background knowledge wrote in a paper.
