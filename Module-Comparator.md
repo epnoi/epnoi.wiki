@@ -22,6 +22,6 @@ These are the routing-keys from the [event-bus](https://github.com/epnoi/epnoi/w
 
 ## Use-Case
 
-When a new event-message is published in the `domain.analyzed` channel, this module will start to calculate the similarities between 
+When a new event-message is published in the `domain.analyzed` channel, this module will read the models built for each resource in that domain ( i.e. document, item, part and word) and will use it to calculate the similarity measure between them. Once the measure is obtained for each resource, it will publish an event-message in the corresponding channel, i.e. `document.analyzed`, or `item.analyzed`, or `part.analyzed` or `word.analyzed`.
 
 ![comparator-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-comparator-use-case.png)
