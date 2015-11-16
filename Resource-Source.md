@@ -6,7 +6,7 @@ A **source** is a repository of one or more [documents](https://github.com/epnoi
 ![source](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-source.png)
 
 ## Range
-A source **contains** zero or ore [documents](https://github.com/epnoi/epnoi/wiki/Resource-Document).
+A source **contains** zero or more [documents](https://github.com/epnoi/epnoi/wiki/Resource-Document).
 
 ## Domain
 *it makes no sense*
