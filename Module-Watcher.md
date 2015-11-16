@@ -1,1 +1,0 @@
-This module notifies to user when a new research resource is added to the system and has enough grade of similarity with the reference resources associated to that user. ![notifier](https://dl.dropboxusercontent.com/u/299257/epnoi/images/notifier.png)

@@ -1,4 +1,4 @@
-This module obtain the most similar resources of a [document](https://github.com/epnoi/epnoi/wiki/Resource-Document), [item](https://github.com/epnoi/epnoi/wiki/Resource-Item), [part](https://github.com/epnoi/epnoi/wiki/Resource-Part) and [word](https://github.com/epnoi/epnoi/wiki/Resource-Word), in a recently analyzed [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain).
+This module obtains the most similar resources of a [document](https://github.com/epnoi/epnoi/wiki/Resource-Document), [item](https://github.com/epnoi/epnoi/wiki/Resource-Item), [part](https://github.com/epnoi/epnoi/wiki/Resource-Part) and [word](https://github.com/epnoi/epnoi/wiki/Resource-Word), in a recently analyzed [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain).
 
 A threshold value is set to define when two resources are considered similar.
 
@@ -21,5 +21,7 @@ These are the routing-keys from the [event-bus](https://github.com/epnoi/epnoi/w
 
 
 ## Use-Case
+
+When a new event-message is published in the `domain.analyzed` channel, this module will start to calculate the similarities between 
 
 ![comparator-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-comparator-use-case.png)

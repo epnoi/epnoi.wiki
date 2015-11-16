@@ -18,4 +18,8 @@ These are the routing-keys from the [event-bus](https://github.com/epnoi/epnoi/w
 
 ## Use-Case
 
+When a new notification has been received in the `domain.closed` channel, this module will read all the documents in that domain to extract terms and relations, and to build a taxonomy from them. For each entity recognized, it will publish a new event-message to the `word.closed` or to the `word.new` channel, depending on they are the same word or a composition of words.
+
+After that, it will gather all the relevant information about the text using the NLP service and the Knowledge-Base service to conclude what is the type of relation that exists, or not, between two terms. For each new relation discovered, a new event-message to `relation.new` or `relation.closed` channel will be published.
+
 ![learner-use-case](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-learner-use-case.png)

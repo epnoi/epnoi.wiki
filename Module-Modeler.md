@@ -26,7 +26,7 @@ These are the routing-keys from the [event-bus](https://github.com/epnoi/epnoi/w
 
 ## Use-Case
 
-Once an event-message has been received from the event-bus in the channel `domain.close`, this module will check that all the *documents* (and *items*) inside it are closed too. If any of them was open, then it will temporarily listen for event-messages related to that type of resource, i.e. `document.close` and/or `item.close`, to be notified when all the elements in a domain are closed.
+Once an event-message has been received from the event-bus in the channel `domain.closed`, this module will check that all the *documents* (and *items*) inside it are closed too. If any of them was open, then it will temporarily listen for event-messages related to that type of resource, i.e. `document.closed` and/or `item.closed`, to be notified when all the elements in a domain are closed.
 
 When all the documents and items of a closed domain are closed too, will modify the domain to set the marked state and will start to build new models for that domain. For each new model built, an event-message will be published in the channel: `model.new` with the uri of the model (e.g. `models/d1-lda`).
 
