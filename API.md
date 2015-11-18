@@ -7,10 +7,6 @@ From the web-service point of view, it is an API that follows the Representation
 
 Some details about resources and operations are presented below. However, if you are impatient ( like me ) , you can follow this [4-steps-guide](https://github.com/epnoi/epnoi/wiki/Api-4steps) to start exploring a group of documents.
 
-## Resources
-
-![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources.png)  
-
 ## Endpoints
 
 You directly can see our list of [common searches](https://github.com/epnoi/epnoi/wiki/Api-Common-Searches) with examples using this API.
@@ -90,19 +86,19 @@ An `Item` is a text or an image of a `Document`.
 - [`DELETE` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Delete)
 - [`DELETE` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Delete)
 
-### Topics
-A `Topic` is a sorted list of `Words` based on co-occurrences in `Documents` of a `Domain`
-- [`GET` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Get)
-- [`GET` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Get)
-- [`GET` topics/{id}/domains](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Domains-Get)
-- [`GET` topics/{id}/documents](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Documents-Get)
-- [`GET` topics/{id}/parts](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Parts-Get)
-- [`GET` topics/{id}/words](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Words-Get)
-- [`PUT` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Put)
-- [`PUT` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Put)
-- [`POST` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Post)
-- [`DELETE` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Delete)
-- [`DELETE` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Delete)
+### Models
+A `Model` is a method for learning representations of `Documents`, `Items`, `Parts` and/or `Words` in a `Domain`
+- [`GET` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Get)
+- [`GET` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Get)
+- [`GET` models/{id}/domains](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Domains-Get)
+- [`GET` models/{id}/documents](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Documents-Get)
+- [`GET` models/{id}/parts](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Parts-Get)
+- [`GET` models/{id}/words](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Words-Get)
+- [`PUT` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Put)
+- [`PUT` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Put)
+- [`POST` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Post)
+- [`DELETE` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Delete)
+- [`DELETE` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Delete)
 
 ### Parts
 A `Part` is an abstract division of a `Document`
