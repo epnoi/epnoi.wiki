@@ -6,10 +6,10 @@ Inspired in the *Data Access Object* (DAO) pattern, a ***Unified Data Manager***
 
 The overall flow is parallelized by modules, and the storage operations are centralized within each module by the *UDM*.
 
+![storage-system](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-storage-system.png)
+
 Currently, the following types of data are handled in the system:
 - **key-value** data: Focused on *unique data*. This allows users to ***iterate*** from more basic to more complex [resources](https://github.com/epnoi/epnoi/wiki/Resources), i.e. as indexes.
 - **column-oriented** data: Focused on *structured data*. This allows users to ***search*** key elements in [resources](https://github.com/epnoi/epnoi/wiki/Resources).
 - **document-oriented** data: Focused on *raw data*. This allows users to ***read*** all the information gathered about a [resource](https://github.com/epnoi/epnoi/wiki/Resources).   
 - **graph** data: Focused on *related data*. This allows users to ***explore*** [resources](https://github.com/epnoi/epnoi/wiki/Resources) through the relationships between them. These relationships may be similarity-based or belonging-based.
-
-![storage-system](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-storage-system.png)
