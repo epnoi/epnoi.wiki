@@ -42,7 +42,7 @@ https://en.wikipedia.org/wiki/Artificial_intelligence
 - **Really Simple Syndication** (RSS): `http://www.rssboard.org/rss-specification`  
 
 ## Future Integrations
-- CIFS/SMB (*dynamic repository*):
+- CIFS/SMB:
 ```
 smb://foo@myserver.example.com/sharename
 ```
@@ -69,4 +69,8 @@ http://api.figshare.com/docs/intro.html
 - arXiv API:
 ```
 http://arxiv.org/help/api/index
+```
+- DBLP Corpora:
+```
+http://dblp.uni-trier.de/faq/How+can+I+download+the+whole+dblp+dataset
 ```

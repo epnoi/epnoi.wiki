@@ -29,3 +29,4 @@
     * [4-Steps](https://github.com/epnoi/epnoi/wiki/Api-4steps)
     * [Common Parameters](https://github.com/epnoi/epnoi/wiki/Api-Common-Parameters)
     * [Common Searches](https://github.com/epnoi/epnoi/wiki/Api-Common-Searches)
+* [Installation](https://github.com/epnoi/epnoi/wiki/Installation)
