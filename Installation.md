@@ -1,9 +1,9 @@
 
 ## Online Service
 
-[http://epnoi.org](http://epnoi.org)
+[http://epnoi.org/api](http://epnoi.org/api)
 
-This is the best way to benefit from all the improvements of the system acquired by means of multiple and heterogeneous corpus added by other users. Because it includes some machine learning functions, the greater the corpus database is, more accurate the results will be.
+This is the best way to benefit from all the improvements acquired by means of multiple and heterogeneous corpus added to the system by other users. Because it includes some machine learning functions, the greater the corpus database is, more accurate the results will be.
 
 ## Local Instance
 
