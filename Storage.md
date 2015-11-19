@@ -11,5 +11,5 @@ The overall flow is parallelized by modules, and the storage operations are cent
 Currently, the following databases are handled in the system:
 - **key-value** database: Focused on *unique data*. This allows users to ***iterate*** from basic to more complex [resources](https://github.com/epnoi/epnoi/wiki/Resources), i.e. as indexes.
 - **column-oriented** database: Focused on *structured data*. This allows users to ***search*** key elements in [resources](https://github.com/epnoi/epnoi/wiki/Resources).
-- **document-oriented** database: Focused on *raw data*. This allows users to ***read*** all the information gathered about a [resource](https://github.com/epnoi/epnoi/wiki/Resources).   
+- **document-oriented** database: Focused on *raw data*. This allows users to ***retrieve*** all the information gathered about a [resource](https://github.com/epnoi/epnoi/wiki/Resources).   
 - **graph** database: Focused on *related data*. This allows users to ***explore*** [resources](https://github.com/epnoi/epnoi/wiki/Resources) through the relationships between them. These relationships may be similarity-based or belonging-based.
