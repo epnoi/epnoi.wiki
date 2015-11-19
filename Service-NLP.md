@@ -9,6 +9,6 @@ In short, it offers:
 - **part-of-speech**: Labels *tokens* with their *POS* tag based on both its definition and its context.
 - **entity recognition**: Identifies entities such as Person, Organization, Location, Time and Numerical expressions.
 
-![service-nlp](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-service-nlp.png)
-
 Currently, it is implemented as a ***internal resource*** and as a ***external resource*** having two interfaces: a *WS-REST* for public clients and a *Thrift-based* for internal clients.
+
+![service-nlp](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-service-nlp.png)
