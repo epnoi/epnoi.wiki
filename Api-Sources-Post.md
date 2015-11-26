@@ -20,6 +20,8 @@ These are some request examples:
 }
 ```
 
-Once the request is accepted by the [API](https://github.com/epnoi/epnoi/wiki/Module-Api) module, a HTTP 202 response will be answered indicating that the instruction was accepted and the resource was marked for the creation (more details [here](https://github.com/epnoi/epnoi/wiki/Module-Api)). An internal event-message is sent to routing-key **source.new** to publish this action and both the [Harvester](https://github.com/epnoi/epnoi/wiki/Module-Harvester) and the [Hoarder](https://github.com/epnoi/epnoi/wiki/Module-Hoarder) module, which are listening for that type of events, will start to make the related operations.
+Once the request is accepted by the [API](https://github.com/epnoi/epnoi/wiki/Module-Api) module, a HTTP 202 response will be answered indicating that the instruction was accepted and the resource was marked for the creation (more details [here](https://github.com/epnoi/epnoi/wiki/Module-Api)).
+
+An internal event-message is sent to routing-key **source.new** to publish this action and both the [Harvester](https://github.com/epnoi/epnoi/wiki/Module-Harvester) and the [Hoarder](https://github.com/epnoi/epnoi/wiki/Module-Hoarder) module, which are listening for that type of events, will start to make the related operations.
 
 ![event-source-new](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-source-new.png)
