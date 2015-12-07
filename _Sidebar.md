@@ -29,4 +29,10 @@
     * [4-Steps](https://github.com/epnoi/epnoi/wiki/Api-4steps)
     * [Common Parameters](https://github.com/epnoi/epnoi/wiki/Api-Common-Parameters)
     * [Common Searches](https://github.com/epnoi/epnoi/wiki/Api-Common-Searches)
+    * [users/](https://github.com/epnoi/epnoi/wiki/Api-Users)
+        * [read-all](https://github.com/epnoi/epnoi/wiki/Api-Users-Get): *retrieve user collections*
+        * [read-id](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Get): *retrieve user instance*
+        * [update](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Put): *update user information*
+        * [create](https://github.com/epnoi/epnoi/wiki/Api-Users-Post): *create user instance*
+        * [delete-id](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Delete): *remove user instance*
 * [Installation](https://github.com/epnoi/epnoi/wiki/Installation)
