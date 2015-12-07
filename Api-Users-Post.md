@@ -5,15 +5,15 @@ If all went well, a response containing the **authorization token** (UUID object
 ### Request example:
 ```json
 {
-    "name": "Guybrush",
-    "surname": "Threepwood",
-    "email": "gthreepwood@mi.com",
+    "name": "François",
+    "surname": "Sautereau",
+    "email": "fsautereau@fs.com",
     "orcid": "1111-2222-3333-4444"
 }
 ```
 * curl:
 ```sh
-curl -i -X POST -d "{ 'email': 'gthreepwood@mi.com'}" http://zavijava.dia.fi.upm.es:8888/api/users
+curl -i -X POST -d "{ 'email': 'fsautereau@fs.com'}" http://zavijava.dia.fi.upm.es:8888/api/users
 ```
 ### Response example:
 ```json

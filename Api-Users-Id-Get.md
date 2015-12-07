@@ -1,4 +1,4 @@
-Details of the [user](https://github.com/epnoi/epnoi/wiki/Resource-User) identified by a URI.
+Details of the [user](https://github.com/epnoi/epnoi/wiki/Resource-User) identified by the *URI*.
 
 You can define particular search options such as *filtering*, *sorting*, *field selection* and/or *paging*, as described in the [common parameters](https://github.com/epnoi/epnoi/wiki/Api-Common-Parameters) section.
 
@@ -10,9 +10,9 @@ curl -i -X GET -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" http://z
 ### Response example:
 ```json
 {
-    "name": "Guybrush",
-    "surname": "Threepwood",
-    "email": "gthreepwood@mi.com",
+    "name": "François",
+    "surname": "Sautereau",
+    "email": "fsautereau@fs.com",
     "orcid": "1111-2222-3333-4444"
 }
 ```
