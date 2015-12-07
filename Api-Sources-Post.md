@@ -29,7 +29,7 @@ An internal event-message is sent to routing-key **source.new** to publish this 
 ![event-source-new](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-event-source-new.png)
 
 ### Request
-```json
+```txt
 POST http://zavijava.dia.fi.upm.es:8888/api/sources/
 HEADER:
   Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c

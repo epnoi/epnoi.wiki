@@ -5,7 +5,7 @@ Modify the [source](https://github.com/epnoi/epnoi/wiki/Resource-User) informati
 ## Update only one attribute value of entity instance
 
 ### Request
-```json
+```txt
 PUT http://zavijava.dia.fi.upm.es:8888/api/sources/11111111-2222-3333-4444-555555555555/name
 HEADER:
   Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c
@@ -31,7 +31,7 @@ curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{ 'n
 ## Update the whole instance
 
 ### Request
-```json
+```txt
 PUT http://zavijava.dia.fi.upm.es:8888/api/sources/11111111-2222-3333-4444-555555555555
 HEADER:
   Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c

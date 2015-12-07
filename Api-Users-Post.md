@@ -5,7 +5,7 @@ A new [user](https://github.com/epnoi/epnoi/wiki/Resource-User) will be created.
 If all went well, a response containing the **authorization token** (UUID objects according to [RFC 4122](https://tools.ietf.org/html/rfc4122.html)) and the **URI of the user** will be answered.
 
 ### Request
-```json
+```txt
 POST http://zavijava.dia.fi.upm.es:8888/api/users/
 Content-Type: application/json
 {

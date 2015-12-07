@@ -1,4 +1,4 @@
-# Delete User
+# Remove User
 
 Delete the [user](https://github.com/epnoi/epnoi/wiki/Resource-User) identified by the *URI*.
 

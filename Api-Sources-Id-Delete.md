@@ -1,4 +1,4 @@
-# Delete Source
+# Remove Source
 
 Delete the [source](https://github.com/epnoi/epnoi/wiki/Resource-Source) identified by the *URI*.
 
