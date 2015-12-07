@@ -22,10 +22,6 @@ curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{ 'n
 ### Response
 ```json
 200 OK
-{
-    "name": "my-new-name",
-    "url": "oaipmh://oa.upm.es/perl/oai2"
-}
 ```
 
 ## Update the whole instance
@@ -49,8 +45,4 @@ curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{ 'n
 ### Response
 ```json
 200 OK
-{
-    "name": "new-name",
-    "url": "oaipmh://oa.upm.es/oai2"
-}
 ```

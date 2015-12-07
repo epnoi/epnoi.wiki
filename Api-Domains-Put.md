@@ -1,6 +1,6 @@
 # Update Domain Collections
 
-Modify the list of [domains](https://github.com/epnoi/epnoi/wiki/Resource-User) recorded in the system.
+Modify the list of [domains](https://github.com/epnoi/epnoi/wiki/Resource-Domain) recorded in the system.
 
 ### Request
 ```txt
