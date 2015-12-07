@@ -9,17 +9,16 @@ HEADER:
   Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c
 Content-Type: application/json
 {
-  "title": "Guided Visibility Sampling",
-  "format": "pdf",
+  "name": "Guided Visibility Sampling",
   "language": "en",
   "date": "20060730",
   "rights": "ACM Publishing License Agreement",
-  "description": "This paper addresses the problem of computing the triangles visible from a region in space."
+  "description": "This research addresses the problem of computing the triangles visible from a region in space."
 }
 ```
 * curl:
 ```sh
-curl -i -X POST -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "'title': 'Guided Visibility Sampling','format': 'pdf','language': 'en','date': '20060730','rights': 'ACM Publishing License Agreement','description': 'This paper addresses the problem of computing the triangles visible from a region in space.'" http://zavijava.dia.fi.upm.es:8888/api/documents
+curl -i -X POST -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{'name': 'Guided Visibility Sampling','language': 'en','date': '20060730','rights': 'ACM Publishing License Agreement','description': 'This research addresses the problem of computing the triangles visible from a region in space.'}" http://zavijava.dia.fi.upm.es:8888/api/documents
 ```
 ### Response
 ```json

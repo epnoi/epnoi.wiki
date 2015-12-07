@@ -34,15 +34,14 @@ HEADER:
 Content-Type: application/json
 
 {
-  "title": "Guided Visibility Sampling",
-  "format": "pdf",
+  "name": "Guided Visibility Sampling",
   "language": "en",
   "date": "20060730"
 }
 ```
 * curl:
 ```sh
-curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{  'title': 'Guided Visibility Sampling',  'format': 'pdf',  'language': 'en',  'date': '20060730'}" http://zavijava.dia.fi.upm.es:8888/api/documents/11111111-2222-3333-4444-555555555555
+curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{  'name': 'Guided Visibility Sampling', 'language': 'en',  'date': '20060730'}" http://zavijava.dia.fi.upm.es:8888/api/documents/11111111-2222-3333-4444-555555555555
 ```
 ### Response
 ```json

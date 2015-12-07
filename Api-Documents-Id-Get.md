@@ -18,11 +18,10 @@ curl -i -X GET -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" http://z
 ```json
 200 OK
 {
-	"title": "Guided Visibility Sampling",
-  "format": "pdf",
-	"language": "en",
+	"name": "Guided Visibility Sampling",
+  "language": "en",
   "date": "20060730",
 	"rights": "ACM Publishing License Agreement",
-	"description": "This paper addresses the problem of computing the triangles visible from a region in space."
+	"description": "This research addresses the problem of computing the triangles visible from a region in space."
 }
 ```
