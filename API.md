@@ -77,7 +77,7 @@ A [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part) is an abstract divis
 - [`GET` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Get): *retrieve part collections*
 - [`GET` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Get): *retrieve part instance*
 - [`PUT` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Put): *update part instance*
-- [`POST` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Post): *create part instance*
+- [`POST` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Post): *create part instance*
 - [`DELETE` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Delete): *remove part collections*
 - [`DELETE` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Delete): *remove part instance*
 
