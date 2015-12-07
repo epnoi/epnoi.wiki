@@ -1,111 +1,30 @@
-# Domain List
-```
-GET /domains
-```
+# Retrieve Domain Collections
 
-## Description
-Returns a list of domains
+List of [domains](https://github.com/epnoi/epnoi/wiki/Resource-Domain) recorded in the system.
 
-## Fields
-For each domain, a short representation composed by **name** and **uri** is returned. If you need more information, you can use the `field selection` parameter (details below)
-
-``` json
-{
-	"name": "iswc-2015",
-	"uri": "/documents/122212"
-}
-```
-
-
-## Parameters
-
-### Filtering
-
-Every field can be used as filter by the relational operator `=`. Numeric values also admit `>` and `<`.
-
-```
-GET /domains?size>100
-```
-
-This returns the list of domains with more than 100 documents
-
-### Sorting
-Allows ascending and descending sorting over multiple fields
-
-```
-GET /domains?sort=-size,+name
-```
-
-This returns a list of documents sorted by descending sizes and ascending names.
-
-### Field Selection
-
-Maybe you need more than default attributes. Choose the returned among described in [Domain](https://github.com/fitash/epnoi/wiki/ApiDomainsIdGet)
-
-```
-GET /domains?fields=name,description,size,uri
-```
-
-### Paging
-
-- `offset`: specific page to be returned. Default is 0.
-- `limit`: max number of resources by page. Default is 20.
-
-```
-GET /domains?offset=2&limit=20
-```
-
-The number of total entries is sent in the `X-Total-Count` HTTP header.  
-Links to the next or previous page are provided in the [HTTP header link](http://tools.ietf.org/html/rfc5988#page-6):  
-
-```
-Link: <http://../domains?offset=2&limit=10>; rel="next",<http://../domains?offset=20&limit=10>; rel="last"
-
-```
-
-## Errors
-
-Uses HTTP Standard codes:   
-
-- **400 - Bad Request**: The request was invalid or cannot be served. The exact error is explained in the error payload.
-
-``` json
-{
-  "message": "Parameter: 'xxxx' does not exist",
-  "code": 34,
-  "moreInfo": "http://.../errors/34"
-} 
-
-```
-
-
-## Example
+You can define particular search options such as *filtering*, *sorting*, *field selection* and/or *paging*, as described in the [common parameters](https://github.com/epnoi/epnoi/wiki/Api-Common-Parameters) section.
 
 ### Request
+```txt
+GET http://zavijava.dia.fi.upm.es:8888/api/domains
+HEADER:
+  Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c
 ```
-GET /domains?sort=-size&fields=name,size,uri
+* curl:
+```sh
+curl -i -X GET -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" http://zavijava.dia.fi.upm.es:8888/api/domains
 ```
-
 ### Response
-``` json
+```json
+200 OK
 {
-	"domains" :
-	[
-		{
-			"name": "iswc-2015",
-			"size": 242,
-			"uri": "/domains/122212"
-		},
-		{
-			"name": "drinventor-graphs",
-			"size": 193,
-			"uri": "/domains/100513"
-		},
-		{
-			"name": "siggraph-2006",
-			"size": 102,
-			"uri": "/domains/823212"
-		},
-	]
+    "domains": [
+      {
+        "uri": "domains/11111111-2222-3333-4444-555555555555"
+      },
+      {
+        "uri": "domains/11111111-2222-3333-4444-000000000000"
+      }
+    ]
 }
 ```
