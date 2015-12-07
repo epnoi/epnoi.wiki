@@ -51,7 +51,7 @@ A [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document) is a resourc
 - [`GET` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Get): *retrieve document instance*
 - [`PUT` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Put): *update document instance*
 - [`POST` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Post): *create document instance*
-- [`DELETE` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Delete): *remove document collections"
+- [`DELETE` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Delete): *remove document collections*
 - [`DELETE` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Delete): *remove document instance*
 
 ### Items
