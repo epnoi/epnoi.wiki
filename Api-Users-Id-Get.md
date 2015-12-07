@@ -1,4 +1,4 @@
-Details of the [user](https://github.com/epnoi/epnoi/wiki/Resource-User) identified by the *URI*.
+Details about the [user](https://github.com/epnoi/epnoi/wiki/Resource-User) identified by the *URI*.
 
 You can define particular search options such as *filtering*, *sorting*, *field selection* and/or *paging*, as described in the [common parameters](https://github.com/epnoi/epnoi/wiki/Api-Common-Parameters) section.
 
