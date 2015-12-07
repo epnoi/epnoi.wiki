@@ -4,8 +4,10 @@ A new [user](https://github.com/epnoi/epnoi/wiki/Resource-User) will be created.
 
 If all went well, a response containing the **authorization token** (UUID objects according to [RFC 4122](https://tools.ietf.org/html/rfc4122.html)) and the **URI of the user** will be answered.
 
-### Request example:
+### Request
 ```json
+POST http://zavijava.dia.fi.upm.es:8888/api/users/
+Content-Type: application/json
 {
     "name": "François",
     "surname": "Sautereau",
@@ -17,7 +19,7 @@ If all went well, a response containing the **authorization token** (UUID object
 ```sh
 curl -i -X POST -d "{ 'email': 'fsautereau@fs.com'}" http://zavijava.dia.fi.upm.es:8888/api/users
 ```
-### Response example:
+### Response
 ```json
 201 Created
 {

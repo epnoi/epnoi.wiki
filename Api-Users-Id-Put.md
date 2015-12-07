@@ -4,8 +4,12 @@ Modify the [user](https://github.com/epnoi/epnoi/wiki/Resource-User) information
 
 ## Update only one attribute value of entity instance
 
-### Request example:
+### Request
 ```json
+PUT http://zavijava.dia.fi.upm.es:8888/api/users/11111111-2222-3333-4444-555555555555/orcid
+HEADER:
+  Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c
+Content-Type: application/json
 {
     "orcid": "1111-2222-3333-3434"
 }
@@ -15,7 +19,7 @@ Modify the [user](https://github.com/epnoi/epnoi/wiki/Resource-User) information
 ```sh
 curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{ 'orcid': '1111-2222-3333-3434'}" http://zavijava.dia.fi.upm.es:8888/api/users/11111111-2222-3333-4444-555555555555/orcid
 ```
-### Response example:
+### Response
 ```json
 200 OK
 {
@@ -28,19 +32,23 @@ curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{ 'o
 
 ## Update the whole instance
 
-### Request example:
+### Request
 ```json
+PUT http://zavijava.dia.fi.upm.es:8888/api/users/11111111-2222-3333-4444-555555555555
+HEADER:
+  Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c
+Content-Type: application/json
+
 {
     "email": "fsautereau@fs.com",
     "orcid": "1111-2222-3333-5555"
 }
 ```
-
 * curl:
 ```sh
 curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{ 'email': 'fsautereau@fs.com','orcid': '1111-2222-3333-5555'}" http://zavijava.dia.fi.upm.es:8888/api/users/11111111-2222-3333-4444-555555555555
 ```
-### Response example:
+### Response
 ```json
 200 OK
 {
