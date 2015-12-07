@@ -19,7 +19,7 @@ This returns a list of documents sorted by descending titles and ascending publi
 
 ### Field Selection
 
-Maybe you need more attributes than default. Using the `fields` parameter you can choose among all available fields of the resource:
+Maybe you need more attributes than default. Using the `fields` parameter you can choose among all available fields of the [resource](https://github.com/epnoi/epnoi/wiki/Resources):
 
 ```
 GET /documents?fields=title,creators,published,uri
@@ -53,6 +53,6 @@ System uses HTTP Standard codes and the exact error is explained in the error pa
   "message": "Parameter: 'xxxx' does not exist",
   "code": 34,
   "moreInfo": "http://.../errors/34"
-} 
+}
 
 ```

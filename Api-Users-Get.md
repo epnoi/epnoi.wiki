@@ -12,12 +12,10 @@ curl -i -X GET -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" http://z
 {
     "users": [
       {
-        "name": "name1",
-        "email":"user1@mail1.com"
+        "uri": "users/11111111-2222-3333-4444-555555555555"
       },
       {
-        "name": "name2",
-        "email":"user2@mail2.com"
+        "uri": "users/11111111-2222-3333-4444-000000000000"
       }
     ]
 }
