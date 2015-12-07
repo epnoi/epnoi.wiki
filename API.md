@@ -18,6 +18,7 @@ First of all, you have to sign-up in the system creating a `User` with your pers
 
 After that, you will receive as response a valid *token* associated to your credentials. As from now, you can operate only including that ***token*** in the Authorization HTTP header for each request.
 
+- [`GET` users/](https://github.com/epnoi/epnoi/wiki/Api-Users-Get)
 - [`GET` users/{id}](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Get)
 - [`PUT` users/{id}](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Put)
 - [`POST` users/](https://github.com/epnoi/epnoi/wiki/Api-Users-Post)
