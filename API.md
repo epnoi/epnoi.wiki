@@ -22,87 +22,87 @@ After that, you will receive as response a valid *token* associated to your cred
 - [`GET` users/{id}](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Get): *retrieve user instance*
 - [`PUT` users/{id}](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Put): *update user information*
 - [`POST` users/](https://github.com/epnoi/epnoi/wiki/Api-Users-Post): *create user instance*
-- [`DELETE` users/{id}](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Delete): *delete user instance*
+- [`DELETE` users/{id}](https://github.com/epnoi/epnoi/wiki/Api-Users-Id-Delete): *remove user instance*
 
 
 
 ### Sources
-A `Source` may be a folder, a compressed file, a OAI-PMH server or a RSS server
-- [`GET` sources](https://github.com/epnoi/epnoi/wiki/Api-Sources-Get)
-- [`GET` sources/{id}](https://github.com/epnoi/epnoi/wiki/Api-Sources-Id-Get)
-- [`PUT` sources](https://github.com/epnoi/epnoi/wiki/Api-Sources-Put)
-- [`PUT` sources/{id}](https://github.com/epnoi/epnoi/wiki/Api-Sources-Id-Put)
-- [`POST` sources/](https://github.com/epnoi/epnoi/wiki/Api-Sources-Post)
-- [`DELETE` sources](https://github.com/epnoi/epnoi/wiki/Api-Sources-Delete)
-- [`DELETE` sources/{id}](https://github.com/epnoi/epnoi/wiki/Api-Sources-Id-Delete)
+A [Source](https://github.com/epnoi/epnoi/wiki/Resource-Source) may be a folder, a compressed file, a OAI-PMH server or a RSS server
+- [`GET` sources](https://github.com/epnoi/epnoi/wiki/Api-Sources-Get): *retrieve source collections*
+- [`GET` sources/{id}](https://github.com/epnoi/epnoi/wiki/Api-Sources-Id-Get): *retrieve source instance*
+- [`PUT` sources](https://github.com/epnoi/epnoi/wiki/Api-Sources-Put): *update source collections*
+- [`PUT` sources/{id}](https://github.com/epnoi/epnoi/wiki/Api-Sources-Id-Put): *update source instance*
+- [`POST` sources/](https://github.com/epnoi/epnoi/wiki/Api-Sources-Post): *create source instance*
+- [`DELETE` sources](https://github.com/epnoi/epnoi/wiki/Api-Sources-Delete): *remove source collections*
+- [`DELETE` sources/{id}](https://github.com/epnoi/epnoi/wiki/Api-Sources-Id-Delete): *remove source instance*
 
 
 ### Domains
-A `Domain` is a group of `Documents`
-- [`GET` domains](https://github.com/epnoi/epnoi/wiki/Api-Domains-Get)
-- [`GET` domains/{id}](https://github.com/epnoi/epnoi/wiki/Api-Domains-Id-Get)
-- [`PUT` domains](https://github.com/epnoi/epnoi/wiki/Api-Domains-Put)
-- [`PUT` domains/{id}](https://github.com/epnoi/epnoi/wiki/Api-Domains-Id-Put)
-- [`POST` domains/](https://github.com/epnoi/epnoi/wiki/Api-Domains-Post)
-- [`DELETE` domains](https://github.com/epnoi/epnoi/wiki/Api-Domains-Delete)
-- [`DELETE` domains/{id}](https://github.com/epnoi/epnoi/wiki/Api-Domains-Id-Delete)
+A [Domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain) is a group of [Documents](https://github.com/epnoi/epnoi/wiki/Resource-Document)
+- [`GET` domains](https://github.com/epnoi/epnoi/wiki/Api-Domains-Get): *retrieve domain collections*
+- [`GET` domains/{id}](https://github.com/epnoi/epnoi/wiki/Api-Domains-Id-Get): *retrieve domain instance*
+- [`PUT` domains](https://github.com/epnoi/epnoi/wiki/Api-Domains-Put): *update domain collections*
+- [`PUT` domains/{id}](https://github.com/epnoi/epnoi/wiki/Api-Domains-Id-Put): *update domain instance*
+- [`POST` domains/](https://github.com/epnoi/epnoi/wiki/Api-Domains-Post): *create domain instance*
+- [`DELETE` domains](https://github.com/epnoi/epnoi/wiki/Api-Domains-Delete): *remove domain collections*
+- [`DELETE` domains/{id}](https://github.com/epnoi/epnoi/wiki/Api-Domains-Id-Delete): *remove domain instance*
 
 ### Documents
-A `Document` is a resource with text, images and so on.
-- [`GET` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Get)
-- [`GET` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Get)
-- [`PUT` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Put)
-- [`PUT` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Put)
-- [`POST` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Post)
-- [`DELETE` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Delete)
-- [`DELETE` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Delete)
+A [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document) is a resource with text, images and so on.
+- [`GET` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Get): *retrieve document collections*
+- [`GET` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Get): *retrieve document instance*
+- [`PUT` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Put): *update document collections*
+- [`PUT` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Put): *update document instance*
+- [`POST` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Post): *create document instance*
+- [`DELETE` documents](https://github.com/epnoi/epnoi/wiki/Api-Documents-Delete): *remove document collections"
+- [`DELETE` documents/{id}](https://github.com/epnoi/epnoi/wiki/Api-Documents-Id-Delete): *remove document instance*
 
 ### Items
-An `Item` is a text or an image of a `Document`.
-- [`GET` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Get)
-- [`GET` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Get)
-- [`PUT` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Put)
-- [`PUT` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Put)
-- [`POST` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Post)
-- [`DELETE` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Delete)
-- [`DELETE` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Delete)
+An [Item](https://github.com/epnoi/epnoi/wiki/Resource-Item) is a text or an image of a [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document).
+- [`GET` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Get): *retrieve item collections*
+- [`GET` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Get): *retrieve item instance*
+- [`PUT` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Put): *update item collections*
+- [`PUT` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Put): *update item instance*
+- [`POST` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Post): *create item instance*
+- [`DELETE` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Delete): *remove item collections*
+- [`DELETE` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Delete): *remove item instance*
 
 ### Models
-A `Model` is a method for learning representations of `Documents`, `Items`, `Parts` and/or `Words` in a `Domain`
-- [`GET` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Get)
-- [`GET` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Get)
-- [`PUT` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Put)
-- [`PUT` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Put)
-- [`POST` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Post)
-- [`DELETE` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Delete)
-- [`DELETE` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Delete)
+A [Model](https://github.com/epnoi/epnoi/wiki/Resource-Model) is a method for learning representations of [Documents](https://github.com/epnoi/epnoi/wiki/Resource-Document), [Items](https://github.com/epnoi/epnoi/wiki/Resource-Item), [Parts](https://github.com/epnoi/epnoi/wiki/Resource-Part) and/or [Words](https://github.com/epnoi/epnoi/wiki/Resource-Word) in a [Domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain)
+- [`GET` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Get): *retrieve model collections*
+- [`GET` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Get): *retrieve model instance*
+- [`PUT` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Put): *update model collections*
+- [`PUT` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Put): *update model instance*
+- [`POST` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Post): *create model instance*
+- [`DELETE` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Delete): *remove model collections*
+- [`DELETE` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Delete): *remove model instance*
 
 ### Parts
-A `Part` is an abstract division of a `Document`
-- [`GET` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Get)
-- [`GET` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Get)
-- [`PUT` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Put)
-- [`PUT` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Put)
-- [`POST` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Post)
-- [`DELETE` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Delete)
-- [`DELETE` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Delete)
+A [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part) is an abstract division of a [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document)
+- [`GET` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Get): *retrieve part collections*
+- [`GET` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Get): *retrieve part instance*
+- [`PUT` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Put): *update part collections*
+- [`PUT` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Put): *update part instance*
+- [`POST` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Post): *create part instance*
+- [`DELETE` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Delete): *remove part collections*
+- [`DELETE` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Delete): *remove part instance*
 
 ### Words
-A `Word` is the smallest unit of a `Document`. It can be a `Term` or an `Entity`.
-- [`GET` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Get)
-- [`GET` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Get)
-- [`PUT` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Put)
-- [`PUT` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Put)
-- [`POST` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Post)
-- [`DELETE` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Delete)
-- [`DELETE` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Delete)
+A [Word](https://github.com/epnoi/epnoi/wiki/Resource-Word) is the smallest unit of a [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document). It can be a [Term](https://github.com/epnoi/epnoi/wiki/Resource-Word) or an [Entity](https://github.com/epnoi/epnoi/wiki/Resource-Word).
+- [`GET` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Get): *retrieve word collections*
+- [`GET` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Get): *retrieve word instance*
+- [`PUT` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Put): *update word collections*
+- [`PUT` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Put): *update word instance*
+- [`POST` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Post): *create word instance*
+- [`DELETE` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Delete): *remove word collections*
+- [`DELETE` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Delete): *remove word instance*
 
 ### Relations
-A relation is a connection between `Entities` or `Terms`. So, it can be a *Semantic Relation* between `Terms` or an *Associative Relation* between `Entities`
-- [`GET` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Get)
-- [`GET` relations/{id}](https://github.com/epnoi/epnoi/wiki/Api-Relations-Id-Get)
-- [`PUT` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Put)
-- [`PUT` relations/{id}](https://github.com/epnoi/epnoi/wiki/Api-Relations-Id-Put)
-- [`POST` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Post)
-- [`DELETE` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Delete)
-- [`DELETE` relations/{id}](https://github.com/epnoi/epnoi/wiki/Api-Relations-Id-Delete)
+A relation is a connection between [Entities](https://github.com/epnoi/epnoi/wiki/Resource-Word) or [Terms](https://github.com/epnoi/epnoi/wiki/Resource-Word). So, it can be a *Semantic Relation* between `Terms` or an *Associative Relation* between `Entities`
+- [`GET` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Get): *retrieve relation collections*
+- [`GET` relations/{id}](https://github.com/epnoi/epnoi/wiki/Api-Relations-Id-Get): *retrieve relation instance*
+- [`PUT` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Put): *update relation collections*
+- [`PUT` relations/{id}](https://github.com/epnoi/epnoi/wiki/Api-Relations-Id-Put): *update relation instance*
+- [`POST` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Post): *create relation instance*
+- [`DELETE` relations](https://github.com/epnoi/epnoi/wiki/Api-Relations-Delete): *remove relation collections*
+- [`DELETE` relations/{id}](https://github.com/epnoi/epnoi/wiki/Api-Relations-Id-Delete): *remove relation instance*
