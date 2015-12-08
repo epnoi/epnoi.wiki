@@ -11,6 +11,8 @@ Some details about resources and operations are presented below. However, if you
 
 You directly can see our list of [common searches](https://github.com/epnoi/epnoi/wiki/Api-Common-Searches) with examples using this API.
 
+![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources.png)
+
 ### Users
 First of all, you have to sign-up in the system creating a `User` with your personal information (*username* and *password*).
 
