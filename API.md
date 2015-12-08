@@ -65,14 +65,14 @@ An [Item](https://github.com/epnoi/epnoi/wiki/Resource-Item) is a text or an ima
 - [`DELETE` items](https://github.com/epnoi/epnoi/wiki/Api-Items-Delete): *remove item collections*
 - [`DELETE` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Delete): *remove item instance*
 
-### Models
-A [Model](https://github.com/epnoi/epnoi/wiki/Resource-Model) is a method for learning representations of [Documents](https://github.com/epnoi/epnoi/wiki/Resource-Document), [Items](https://github.com/epnoi/epnoi/wiki/Resource-Item), [Parts](https://github.com/epnoi/epnoi/wiki/Resource-Part) and/or [Words](https://github.com/epnoi/epnoi/wiki/Resource-Word) in a [Domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain)
-- [`GET` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Get): *retrieve model collections*
-- [`GET` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Get): *retrieve model instance*
-- [`PUT` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Put): *update model instance*
-- [`POST` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Post): *create model instance*
-- [`DELETE` models](https://github.com/epnoi/epnoi/wiki/Api-Models-Delete): *remove model collections*
-- [`DELETE` models/{id}](https://github.com/epnoi/epnoi/wiki/Api-Models-Id-Delete): *remove model instance*
+### Topics
+A [Topic](https://github.com/epnoi/epnoi/wiki/Resource-Topic) is a set of [words](https://github.com/epnoi/epnoi/wiki/Resource-Word) semantically related in a [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain)
+- [`GET` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Get): *retrieve topic collections*
+- [`GET` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Get): *retrieve topic instance*
+- [`PUT` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Put): *update topic instance*
+- [`POST` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Post): *create topic instance*
+- [`DELETE` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Delete): *remove topic collections*
+- [`DELETE` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Delete): *remove topic instance*
 
 ### Parts
 A [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part) is an abstract division of a [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document)

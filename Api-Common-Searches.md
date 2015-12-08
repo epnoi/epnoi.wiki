@@ -4,7 +4,7 @@ All the request can use these [common parameters](https://github.com/fitash/epno
 ### search a domain by name
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains?name=iswc*
+curl -i -X GET http://epnoi.org/api/domains?name=iswc*
 ```
 
 Sample Response:
@@ -28,7 +28,7 @@ Sample Response:
 ### read details of a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<133203>
+curl -i -X GET http://epnoi.org/api/domains/<133203>
 ```
 
 Sample Response:
@@ -49,7 +49,7 @@ Sample Response:
 ### list documents of a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/documents
+curl -i -X GET http://epnoi.org/api/documents?domain=133203
 ```
 
 Sample Response:
@@ -58,11 +58,11 @@ Sample Response:
 {
 	"documents": [
 		{
-			"title": "Variational Harmonic Maps for Space Deformation",
+			"name": "Variational Harmonic Maps for Space Deformation",
 			"uri": "/documents/223921133"
 		},
 		{
-			"title": "Toward clearer skies: Challenges in regulating transboundary haze in Southeast Asia",
+			"name": "Toward clearer skies: Challenges in regulating transboundary haze in Southeast Asia",
 			"uri": "/documents/400921102"
 		}
 	]
@@ -72,7 +72,7 @@ Sample Response:
 ### list topics discovered in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/topics
+curl -i -X GET http://epnoi.org/api/models?domain=133203&fields=topics
 ```
 
 Sample Response:
@@ -81,12 +81,48 @@ Sample Response:
 {
 	"topics": [
 		{
-			"sample": "bound,proceed,overal,connect,necessari,architectur,particular,actual,total,although",
-			"uri": "/topics/7439991222"
+			"id": 0,
+			"sample": "graphic,computer,category,capture,processing,realism",
+			"words": [
+				{
+					"word": "words/123423423",
+					"value": "graphic",
+					"weight": 0.4345
+				},
+				{
+					"word": "words/123424433",
+					"value": "computer",
+					"weight": 0.3745
+				},
+				{
+					"word": "words/123423293",
+					"value": "category",
+					"weight": 0.3445
+				}
+				..
+			]
 		},
 		{
-			"sample": "symmetr,toward,higher,accord,bottom,match,comment,label,global,account",
-			"uri": "/topics/5109991223"
+			"id": 1,
+			"sample": "color,illumination,polarization,video",
+			"words": [
+				{
+					"word": "words/446423423",
+					"value": "color",
+					"weight": 0.5645
+				},
+				{
+					"word": "words/473424433",
+					"value": "illumination",
+					"weight": 0.5345
+				},
+				{
+					"word": "words/523423293",
+					"value": "polarization",
+					"weight": 0.4345
+				}
+				..
+			]
 		}
 	]
 }
@@ -96,21 +132,21 @@ Sample Response:
 ### list organizations discovered in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/entities?type=organization
+curl -i -X GET http://epnoi.org/api/words?domain=133203&type=organization
 ```
 
 Sample Response:
 
 ``` json
 {
-	"entities": [
+	"words": [
 		{
 			"name": "Universidad_Politecnica_Madrid",
-			"uri": "/entities/19374273"
+			"uri": "/words/19374273"
 		},
 		{
 			"name": "Ontology_Engineering_Group",
-			"uri": "/entities/2239991223"
+			"uri": "/words/2239991223"
 		}
 	]
 }
@@ -120,7 +156,7 @@ Sample Response:
 ### list semantic relations discovered in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/relations?type=semantic
+curl -i -X GET http://epnoi.org/api/relations?domain=133203&type=semantic
 ```
 
 Sample Response:
@@ -132,22 +168,22 @@ Sample Response:
 			"uri": "/relations/19374273",
 			"domain": {
 				"value": "vehicle",
-				"uri": "terms/11002201"
+				"uri": "words/11002201"
 			},
 			"range": {
 				"value": "bike",
-				"uri": "terms/11239383"
+				"uri": "words/11239383"
 			}
 		},
 		{
 			"uri": "/relations/74311293",
 			"domain": {
 				"value": "university",
-				"uri": "terms/83384231"
+				"uri": "words/83384231"
 			},
 			"range": {
 				"value": "graduate_school",
-				"uri": "terms/43223001"
+				"uri": "words/43223001"
 			}
 		}
 	]
@@ -159,33 +195,33 @@ Sample Response:
 ### list terms, sorted by frequency, in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/domains/<133203>/terms?sort=-times
+curl -i -X GET http://epnoi.org/api/words?domain=133203&type=terms&sort=-times
 ```
 
 Sample Response:
 
 ``` json
 {
-	"terms": [
+	"words": [
 		{
-			"name": "word",
+			"name": "world",
 			"times": 78,
-			"uri": "/terms/19374273"
+			"uri": "words/19374273"
 		},
 		{
 			"name": "sense",
 			"times": 72,
-			"uri": "/terms/342210933"
+			"uri": "words/342210933"
 		}
 	]
 }
 ```
 
 
-### search a document by title
+### search a document by name
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/documents?title=Toward*
+curl -i -X GET http://epnoi.org/api/documents?name=Toward*
 ```
 
 Sample Response:
@@ -194,21 +230,21 @@ Sample Response:
 {
 	"documents": [
 		{
-			"title": "Toward Evaluating Lighting Design Interface Paradigms for Novice Users",
+			"name": "Toward Evaluating Lighting Design Interface Paradigms for Novice Users",
 			"uri": "/documents/223921102"
 		},
 		{
-			"title": "Toward clearer skies: Challenges in regulating transboundary haze in Southeast Asia",
+			"name": "Toward clearer skies: Challenges in regulating transboundary haze in Southeast Asia",
 			"uri": "/documents/400921102"
 		}
-	]	
+	]
 }
 ```
 
 ### search the last document added from a source
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/documents?source=mySource&sort=-added&limit=1
+curl -i -X GET http://epnoi.org/api/documents?source=mySource&sort=-added&limit=1
 ```
 
 Sample Response:
@@ -217,17 +253,17 @@ Sample Response:
 {
 	"documents": [
 		{
-			"title": "Variational Harmonic Maps for Space Deformation",
+			"name": "Variational Harmonic Maps for Space Deformation",
 			"uri": "/documents/437921102"
 		}
-	]	
+	]
 }
 ```
 
-### read the topic distribution of a document
+### read the topic distribution of a document in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/documents/<437921102>/topics
+curl -i -X GET http://epnoi.org/api/models?domain=1223443&document=437921102&fields=topics
 ```
 
 Response:
@@ -236,26 +272,14 @@ Response:
 {
 	"topics": [
 		{
-			"sample": "bound,proceed,overal,connect,necessari,architectur,particular,actual,total,although",
-			"uri": "/topics/1102",
+			"id": "0",
 			"rate": 0.56647
 		},
 		{
-			"sample": "illumin,frequenc,diffus,reflect,specular,light,valid,materi,scene,simul",
-			"uri": "/topics/1376",
+			"id": "1",
 			"rate": 0.32234
-		},
-		{
-			"sample": "pixel,either,accur,suffici,render,surfac,control,captur,reproduc,simmilar",
-			"uri": "/topics/2052",
-			"rate": 0.78828
-		},
-		{
-			"sample": "finit,numer,solid,coupl,scheme,densiti,boundari,physic,discret,author",
-			"uri": "/topics/4434",
-			"rate": 0.32291
 		}
-	]	
+	]
 }
 ```
 
@@ -263,7 +287,7 @@ Response:
 ### list documents, sorted by rate, containing a topic
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/topics/<2052>/documents?sort=-rate
+curl -i -X GET http://epnoi.org/api/topics/<2052>/documents?sort=-rate
 ```
 
 Response:
@@ -291,14 +315,14 @@ Response:
 			"uri": "/documents/437921102",
 			"rate": 0.78828
 		}
-	]	
+	]
 }
 ```
 
 ### list top ten words of a topic sorted by rate
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/topics/<2052>/words?sort=-rate&limit=10
+curl -i -X GET http://epnoi.org/api/topics/<2052>/words?sort=-rate&limit=10
 ```
 
 Response:
@@ -326,14 +350,14 @@ Response:
 			"value": "procedure",
 			"rate": 0.04291
 		}
-	]	
+	]
 }
 ```
 
 ### search entity by name
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/entities?type=place&name=madrid*
+curl -i -X GET http://epnoi.org/api/entities?type=place&name=madrid*
 ```
 
 Sample Response:
@@ -349,14 +373,14 @@ Sample Response:
 			"name": "madrid_arena",
 			"uri": "/entities/883732"
 		}
-	]	
+	]
 }
 ```
 
 ### search domains where an entity appears
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/entities/<709264>/domains?sort=-times
+curl -i -X GET http://epnoi.org/api/entities/<709264>/domains?sort=-times
 ```
 
 Sample Response:
@@ -384,14 +408,14 @@ Sample Response:
 			"uri": "/domains/124531",
 			"times": 292
 		}
-	]	
+	]
 }
 ```
 
 ### search documents where an entity appears
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/entities/<709264>/documents?sort=-times
+curl -i -X GET http://epnoi.org/api/entities/<709264>/documents?sort=-times
 ```
 
 Sample Response:
@@ -419,7 +443,7 @@ Sample Response:
 			"uri": "/documents/124531",
 			"times": 25
 		}
-	]	
+	]
 }
 ```
 
@@ -427,7 +451,7 @@ Sample Response:
 ### search places (entities) related to a given place (entity) in documents of a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/v1/entities/<709264>/relations?range=place&document.domain.uri=709264
+curl -i -X GET http://epnoi.org/api/entities/<709264>/relations?range=place&document.domain.uri=709264
 ```
 
 Response:
@@ -443,7 +467,7 @@ Response:
 			},
 			"y": {
 				"name": "mostoles",
-				"uri": "/terms/283375"	
+				"uri": "/terms/283375"
 			},
 			"document" : {
 				"uri" : "/documents/2223323"
@@ -457,7 +481,7 @@ Response:
 			},
 			"y": {
 				"name": "alcorcon",
-				"uri": "/terms/104375"	
+				"uri": "/terms/104375"
 			},
 			"document" : {
 				"uri" : "/documents/2223323"
@@ -471,13 +495,12 @@ Response:
 			},
 			"y": {
 				"name": "boadilla_del_monte",
-				"uri": "/terms/5473366"	
+				"uri": "/terms/5473366"
 			},
 			"document" : {
 				"uri" : "/documents/2223323"
 			}
 		}
-	]	
+	]
 }
 ```
-
