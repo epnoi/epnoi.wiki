@@ -19,6 +19,6 @@ curl -i -X GET -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" http://z
 200 OK
 {
 	"type": "associative",
-  "describes": "greater-than"
+  "describes": "antonymy"
 }
 ```
