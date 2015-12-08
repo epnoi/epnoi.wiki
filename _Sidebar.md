@@ -12,7 +12,7 @@
         * [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document)
         * [Item](https://github.com/epnoi/epnoi/wiki/Resource-Item)
         * [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part)
-        * [Model](https://github.com/epnoi/epnoi/wiki/Resource-Model)
+        * [Topic](https://github.com/epnoi/epnoi/wiki/Resource-Topic)
         * [Word](https://github.com/epnoi/epnoi/wiki/Resource-Word)
         * [Relation](https://github.com/epnoi/epnoi/wiki/Resource-Relation)
     * [Modules](https://github.com/epnoi/epnoi/wiki/Modules)
