@@ -30,7 +30,7 @@ curl -i -X GET -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" http://z
 
 And, when it will be complete, close it:  
 ``` sh
-curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{'status':'close'}" http://zavijava.dia.fi.upm.es:8888/api/domains/myFirstDomain
+curl -i -X PUT -H "Authorization: 70b88ce0-9cb8-23e5-62dd-0002a4d3c52c" -d "{'status':'close'}" http://zavijava.dia.fi.upm.es:8888/api/domains/myFirstDomain/status
 ```
 
 ## 4. Explore!!    

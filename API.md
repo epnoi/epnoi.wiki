@@ -66,7 +66,7 @@ An [Item](https://github.com/epnoi/epnoi/wiki/Resource-Item) is a text or an ima
 - [`DELETE` items/{id}](https://github.com/epnoi/epnoi/wiki/Api-Items-Id-Delete): *remove item instance*
 
 ### Topics
-A [Topic](https://github.com/epnoi/epnoi/wiki/Resource-Topic) is a set of [words](https://github.com/epnoi/epnoi/wiki/Resource-Word) semantically related in a [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain)
+A [Topic](https://github.com/epnoi/epnoi/wiki/Resource-Topic) is a set of [words](https://github.com/epnoi/epnoi/wiki/Resource-Word) related in a [domain](https://github.com/epnoi/epnoi/wiki/Resource-Domain)
 - [`GET` topics](https://github.com/epnoi/epnoi/wiki/Api-Topics-Get): *retrieve topic collections*
 - [`GET` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Get): *retrieve topic instance*
 - [`PUT` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Put): *update topic instance*
@@ -75,7 +75,7 @@ A [Topic](https://github.com/epnoi/epnoi/wiki/Resource-Topic) is a set of [words
 - [`DELETE` topics/{id}](https://github.com/epnoi/epnoi/wiki/Api-Topics-Id-Delete): *remove topic instance*
 
 ### Parts
-A [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part) is an abstract division of a [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document)
+A [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part) is an abstract division of a [Item](https://github.com/epnoi/epnoi/wiki/Resource-Item)
 - [`GET` parts](https://github.com/epnoi/epnoi/wiki/Api-Parts-Get): *retrieve part collections*
 - [`GET` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Get): *retrieve part instance*
 - [`PUT` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Put): *update part instance*
@@ -84,7 +84,7 @@ A [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part) is an abstract divis
 - [`DELETE` parts/{id}](https://github.com/epnoi/epnoi/wiki/Api-Parts-Id-Delete): *remove part instance*
 
 ### Words
-A [Word](https://github.com/epnoi/epnoi/wiki/Resource-Word) is the smallest unit of a [Document](https://github.com/epnoi/epnoi/wiki/Resource-Document). It can be a [Term](https://github.com/epnoi/epnoi/wiki/Resource-Word) or an [Entity](https://github.com/epnoi/epnoi/wiki/Resource-Word).
+A [Word](https://github.com/epnoi/epnoi/wiki/Resource-Word) is the smallest unit of a [Part](https://github.com/epnoi/epnoi/wiki/Resource-Part). It can be a [Term](https://github.com/epnoi/epnoi/wiki/Resource-Word) or an [Entity](https://github.com/epnoi/epnoi/wiki/Resource-Word).
 - [`GET` words](https://github.com/epnoi/epnoi/wiki/Api-Words-Get): *retrieve word collections*
 - [`GET` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Get): *retrieve word instance*
 - [`PUT` words/{id}](https://github.com/epnoi/epnoi/wiki/Api-Words-Id-Put): *update word instance*

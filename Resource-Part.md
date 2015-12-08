@@ -1,4 +1,4 @@
-A **part** is logical section of text inside a [item](https://github.com/epnoi/epnoi/wiki/Resource-Item).
+A **part** is a logical section of text in a [item](https://github.com/epnoi/epnoi/wiki/Resource-Item).
 
 ![part](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-part.png)
 
