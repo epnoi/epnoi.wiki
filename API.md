@@ -7,11 +7,13 @@ From the web-service point of view, it is an API that follows the Representation
 
 Some details about resources and operations are presented below. However, if you are impatient ( like me ) , you can follow this [4-steps-guide](https://github.com/epnoi/epnoi/wiki/Api-4steps) to start exploring a group of documents.
 
+![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources.png)
+
 ## Endpoints
 
 You directly can see our list of [common searches](https://github.com/epnoi/epnoi/wiki/Api-Common-Searches) with examples using this API.
 
-![resources](https://dl.dropboxusercontent.com/u/299257/epnoi/images/epnoi-resources.png)
+![paper](https://dl.dropboxusercontent.com/u/299257/epnoi/images/paper-to-resources.png)
 
 ### Users
 First of all, you have to sign-up in the system creating a `User` with your personal information (*username* and *password*).
