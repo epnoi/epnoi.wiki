@@ -2,7 +2,7 @@
 This guide is for impatients, so here you have all the information to add documents and explore them quickly. Let's go!
 
 ## 0. Create the `user`
-Or read the authorization token if user was already created:
+Or use the authorization token if user was already created:
 ```sh
 curl -i -X POST -d "{ 'email': 'gthreepwood@mi.com'}" http://zavijava.dia.fi.upm.es:8888/api/users
 ```
