@@ -1,4 +1,4 @@
-All the request can use these [common parameters](https://github.com/fitash/epnoi/wiki/ApiCommonParameters).
+First, see [common parameters](https://github.com/fitash/epnoi/wiki/ApiCommonParameters) to know how to build queries.
 
 
 ### search a domain by name
@@ -28,7 +28,7 @@ Sample Response:
 ### read details of a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/domains/<133203>
+curl -i -X GET http://epnoi.org/api/domains/133203
 ```
 
 Sample Response:
@@ -213,7 +213,7 @@ Sample Response:
 ### read the topic distribution of a document in a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/documents/437921102?domain=1223443&fields=topics
+curl -i -X GET http://epnoi.org/api/documents/437921102?domain=1223443&fields=topic
 ```
 
 Response:
@@ -269,7 +269,7 @@ Response:
 }
 ```
 
-### list of top ten words of a topic sorted by rate
+### top ten words of a topic sorted by rate
 
 ``` sh
 curl -i -X GET http://epnoi.org/api/topics/2052?fields=words&sort=-rate&limit=10
@@ -401,7 +401,7 @@ Sample Response:
 ### search entities related to a given place (entity) in documents of a domain
 
 ``` sh
-curl -i -X GET http://epnoi.org/api/relations?x=+-709264&y=+-709264&domain=334824
+curl -i -X GET http://epnoi.org/api/relations?domain=334824&any=709264
 ```
 
 Response:

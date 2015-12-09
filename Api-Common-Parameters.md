@@ -6,7 +6,13 @@ Every field of a resource can be used as filter by the relational operator `=`. 
 GET /documents?words.size>100
 ```
 
-This returns the list of documents with more than 100 words
+This returns the list of documents with more than 100 words.
+
+Every resource can be filtered by other resource (singular and lower-case) as related, so:
+```
+GET /documents?domain=1488437
+```
+will return the list of documents in the domain with uri: `domains/1488437`.
 
 ### Sorting
 Allows ascending and descending sorting over multiple fields
@@ -14,7 +20,6 @@ Allows ascending and descending sorting over multiple fields
 ```
 GET /documents?sort=-title,+published
 ```
-
 This returns a list of documents sorted by descending titles and ascending publication dates.
 
 ### Field Selection
@@ -24,6 +29,11 @@ Maybe you need more attributes than default. Using the `fields` parameter you ca
 ```
 GET /documents?fields=title,creators,published,uri
 ```
+Also, every resource can include other related resource by adding the name of the resource (singular and lower-case):
+```
+GET /documents/34234235?fields=title,domain
+```
+This return the title of the document and the list of domains where it is contained.
 
 ### Paging
 
